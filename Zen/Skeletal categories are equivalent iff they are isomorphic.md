@@ -20,7 +20,7 @@ $$
 > and $\epsilon: 1 \Rightarrow FG : \cat D \to \cat D$,
 > which must be identities since $\cat C$ and $\cat D$ are skeletal. <span class="QED"/>
 
-This is a lemma for the stronger [[Categories are equivalent iff they have isomorphic skeleta]].
+This is a lemma for the stronger [[Assuming choice, categories are equivalent iff they have isomorphic skeleta]].
 #
 ---
 #state/tidy | #lang/en | #SemBr

@@ -44,7 +44,7 @@ Those based on Substance, and those based on Form.
 - [[Structural set theory]]
   - [[ETCS]]
 
-All of these are formulated in [[1st-order logic]], refer to [[Conventions of 1st-order logic in these notes]].
+All of these are formulated in [[Predicate logic]], refer to [[Conventions of predicate logic in these notes]].
 
 ## Sets within other foundations
 

@@ -13,7 +13,7 @@ the precise selection of representatives usually doesn't matter.
 
 ## Properties
 
-- [[Categories are equivalent iff they have isomorphic skeleta]]
+- [[Assuming choice, categories are equivalent iff they have isomorphic skeleta]]
 
 ## Examples
 

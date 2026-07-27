@@ -3,10 +3,10 @@ tags:
   - public
 mathLink: Conventions of $1$st-order logic in these notes
 ---
-[[1st-order logic]]
+[[Predicate logic]]
 # Conventions of $1$st-order logic in these notes
 
-See also [[Conventions of 0th-order logic in these notes]]
+See also [[Formal language of propositional logic]]
 
 ## Quantification
 
@@ -16,7 +16,7 @@ $$
 (\exists x)\varphi(x) \qquad (\forall x)\varphi(x)
 \end{align*}
 $$
-If $\opn T$ is a type, then either of the following notations may be used for “there exists $x$ of type $\opn T$ satisfying $\varphi(x)$” (the notation for the universal quantifier is similar)
+If $\opn T$ is a sort, then either of the following notations may be used for “there exists $x$ of type $\opn T$ satisfying $\varphi(x)$” (the notation for the universal quantifier is similar)
 $$
 \begin{align*}
 (\exists x: \opn T)\varphi(x) \qquad (\exists \opn{T} x)\varphi(x)

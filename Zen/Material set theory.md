@@ -13,7 +13,7 @@ These theories introduce a [[Cumulative hierarchy]].
 
 ## Setup
 
-Unless otherwise specified, we deploy [[1st-order logic]] on a universe $\mathcal{W}$ of objects with the primitive notions[^2006]
+Unless otherwise specified, we deploy [[Predicate logic]] on a universe $\mathcal{W}$ of objects with the primitive notions[^2006]
 
 - $x = y$ iff $x$ is the same object as $y$;
 - $\shood(x)$ iff $x$ is a set;

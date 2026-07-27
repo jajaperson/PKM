@@ -16,7 +16,7 @@ The distinction is best understood in terms of the attitude with which type theo
 
 - Many type theories are implementable as programming languages, since terms compute by normalization.
 - A type theory is its own deduction system, where we use the paradigm of [[propositions as types]]. 
-  On the other hand, a set theory is typically formulated within an “outer layer” of [[1st-order logic]].
+  On the other hand, a set theory is typically formulated within an “outer layer” of [[Predicate logic]].
 - Type theory is especially well suited to [[Proof-relevant mathematics]], again since treating [[propositions as types]] means proofs are literal terms which can be further used and computed with.
 - A type theory has more subtle treatment of equality. 
   There exist distinct notions of [[Judgemental equality]] and propositional or [[typal equality]].
