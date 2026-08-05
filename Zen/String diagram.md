@@ -5,7 +5,7 @@ tags:
 [[Category theory MOC]]
 # String diagram
 
-**String diagrams** are a convenient notation for depicting 0-cells, 1-cells, and 2-cells in a [[Bicategory|bicategory]], and in particular, objects and morphisms in a [[monoidal category]] (this is a special case called a [[Single faced string diagram]]):
+**String diagrams** are a convenient notation for depicting 0-cells, 1-cells, and 2-cells in a [[2-category|bicategory]], and in particular, objects and morphisms in a [[monoidal category]] (this is a special case called a [[Single faced string diagram]]):
 
 ![[Commutative_diagram_to_string_diagram.svg#invert]]
 

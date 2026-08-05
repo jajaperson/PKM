@@ -5,38 +5,26 @@ tags:
 [[Category]]
 # Types of category
 
-
-```mermaid
-graph TD
-	category
-	empty
-	thin
-	skeletal
-	posetal
-	groupoid
-	disjoint
-  connex
-	thin-->posetal
-	skeletal-->posetal
-	groupoid-->discrete
-	disjoint-->discrete
-	discrete-->empty
-	posetal-->discrete
-	category-->thin
-	category-->skeletal
-	category-->groupoid
-	category-->disjoint
-	posetal-->connex
-	connex-->empty
-```
 - [[Empty category]]
 - [[Discrete category]]
-- [[Connex category]]
 - [[Groupoid]]
 - [[Disjoint category]]
 - [[Posetal category]]
 - [[Thin category]]
 - [[Skeletal category]]
+
+## Univalence
+
+- [[Univalent category]]
+- [[Gaunt category]]
+
+## Evil classification
+
+The following are not invariant under equivalence of categories
+
+- [[Skeletal category]]
+
+Properties related to univalence could also, technically, be included here.
 
 
 ---

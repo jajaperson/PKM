@@ -3,14 +3,17 @@ tags:
   - public
 aliases:
   - "#category/monoidal"
+mathLink-blocks:
+  product: tensor product
+  unit: tensor unit
 ---
 [[Category theory MOC]]
 # Monoidal category
 
 A **monoidal category** is the vertical [[categorification]] of a [[monoid]]. 
 Explicitly, a monoidal category $\cat C$ is equipped with[^1978] #m/def/cat 
-1. a [[Multifunctor|bifunctor]] $(\otimes) : \cat C \times \cat C \to \cat C$ called the **tensor product**;
-2. an object $1 \in \cat C$ called the **tensor unit**;
+1. a [[Multifunctor|bifunctor]] $(\otimes) : \cat C \times \cat C \to \cat C$ called the **tensor product**; ^product
+2. an object $1 \in \cat C$ called the **tensor unit**; ^unit
 3. a [[Natural isomorphism|natural isomorphism]] with components $\alpha_{x,y,z} : (x \otimes y) \otimes z \to x \otimes (y \otimes z)$ in [[Functor category|$\cat C^{\cat C \times \cat C \times \cat C}$]] called the **associator**;
 4. a [[Natural isomorphism|natural isomorphism]] with components $\lambda_{x} : 1 \otimes x \to x$ in [[Endofunctor category|$\cat C^{\cat C}$]] called the **left-unitor**; and
 5. a [[Natural isomorphism|natural isomorphism]] with components $\rho_{x}: x \otimes 1 \to x$ in [[Endofunctor category|$\cat C^{\cat C}$]] called the **right-unitor**; 
@@ -39,7 +42,7 @@ The appropriate morphism of monoidal categories is the [[Monoidal functor]].
 
 ## Other perspectives
 
-A monoidal category may be viewed as a single-object (“connected”) [[bicategory]].
+A monoidal category may be viewed as a single-object (“connected”) [[2-category]].
 
 ## Diagrammatics
 
@@ -50,6 +53,7 @@ The diagrammatics of a monoidal category are [[Single faced string diagram|singl
 - [[Examples of monoidal categories]]
 - [[Monoidal functor]]
 - [[Monoidal category]]
+- [[Delooping bicategory]]
 #
 ---
 #state/develop | #lang/en | #SemBr

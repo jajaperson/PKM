@@ -100,7 +100,17 @@ $$
 
 [^1]: See [[q-analogue]].
 
+### Annihilators
 
+> [!question]+
+> Fix a simple module $V(\ell,r)$. It is clear that the two-sided ideal
+> $$
+> \begin{align*}
+> I(\ell,r) := \left\langle  a^\ell, d^\ell, \prod_{i = 1}^\ell (b-q^{r+i-1}), \prod_{i = 1}^\ell (v-q^{i-r-\ell}) \right \rangle 
+> \end{align*}
+> $$
+> annihilates $V(\ell,r)$.
+> Are there any others?
 
 #
 ---

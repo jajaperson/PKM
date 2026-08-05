@@ -9,7 +9,7 @@ aliases:
 
 Let $R$ be a [[commutative ring]] and $\cat C$ be a [[small category]].
 The <dfn>category rng</dfn> $\mathcal{K} \cat C$ is a [[R-semigroup]] constructed from the [[free module]] $\mathcal{K} ^{(\cat C_{1})}$. #m/def/cat 
-This is a generalization of the [[monoid ring]] in light of [[monoids as categories]].
+This is a generalization of the [[monoid ring]] in light of [[Delooping category]].
 In the case $\Ob(\cat C)$ is finite, this construction gives an [[Ring extension|extension ring]] of $\mathcal{K}$
 called the <dfn>category ring</dfn>.
 

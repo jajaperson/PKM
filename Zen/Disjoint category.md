@@ -12,7 +12,7 @@ $$
 (\forall X, Y \in \cat C) [X \neq Y \implies \cat C {(X, Y)} = \emptyset]
 \end{align*}
 $$
-Such a category may be viewed as the [[coproduct category]] of [[Monoids as categories|monoids-as-categories]].
+Such a category may be viewed as the [[coproduct category]] of [[Delooping category|monoids-as-categories]].
 
 ---
 #state/tidy | #SemBr | #lang/en

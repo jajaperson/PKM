@@ -30,7 +30,7 @@ See [[types of category]].
 
 ### Not exactly a category
 
-- [[Bicategory]]
+- [[2-category]]
 - [[Higher category]]
 - [[Displayed category]]
 

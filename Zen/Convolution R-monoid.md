@@ -1,6 +1,6 @@
 ---
 date: 2026-07-20
-mathLink: convolution $\mathcal{K}$-monoid
+mathLink: Convolution $\mathcal{K}$-monoid
 tags:
   - public
 ---

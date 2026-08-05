@@ -57,4 +57,4 @@ For a larger list, see [[Glossary of categories]].
 
 [^1]: Without univalence, we get a [[preorder]].
 
-[^2]: It turns out this is only works properly for “0-dimensional” theories. Since categories are 1-dimensional, they assemble into a 2-dimensional object called a [[Bicategory]].
+[^2]: It turns out this is only works properly for “0-dimensional” theories. Since categories are 1-dimensional, they assemble into a 2-dimensional object called a [[2-category]].

@@ -63,7 +63,7 @@ $$
 \qquad
 \left[
 \begin{array}{ccc|c}
-1 & 0 & 0 & 0 \\
+1 & 0 & 5 & 0 \\
 0 & 1 & \frac{1}{2} & \frac{1}{2} \\
 0 & 0 & 0 & 1
 \end{array}

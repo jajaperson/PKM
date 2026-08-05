@@ -7,7 +7,7 @@ aliases: braided monoidal functor
 # Monoidal functor
 
 Let $\cat C, \cat D$ be monoidal categories.[^a]
-A [[functor]] $T : \cat C \to \cat D$ is called **monoidal** iff it is eqquipped with an isomorphism $\nu : \mathbb{1} \to T\mathbb{1}$ in $\cat D$
+A [[functor]] $T : \cat C \to \cat D$ is called <dfn>lax monoidal</dfn> if it is equipped with a morphism $\nu : \mathbb{1} \to T\mathbb{1}$ in $\cat D$
 and a natural isomorphism with components $\gamma_{x,y} : Tx \otimes Ty \to T(x \otimes y)$ in $\cat D^{\cat C \times \cat C}$,
 compatible with associativity
 

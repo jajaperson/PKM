@@ -5,7 +5,7 @@ tags:
 [[Skeletal category]]
 # Skeleton category
 
-Let $\cat C$ be a [[category]].
+Let $\cat C$ be a [[strict category]].
 A **skeleton** $\opn{Sk} \cat C$ is a [[Skeletal category|skeletal]] [[subcategory]] whose inclusion functor makes it [[Equivalence of categories|equivalent]] to $\cat C$. #m/def/cat/evil 
 Thus, an object in $\opn{Sk} \cat C$ is a representative of an [[isomorphism class]] in $\cat C$.
 While this construction is not generally unique, 

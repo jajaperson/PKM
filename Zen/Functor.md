@@ -1,6 +1,7 @@
 ---
 tags:
   - public
+aliases: endofunctor
 ---
 [[Category theory MOC]]
 # Functor

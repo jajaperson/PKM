@@ -57,7 +57,7 @@ where $f^* : \cat E_{y} \to \cat E_{x}$ is the <dfn>base change functor</dfn> ta
 > we see that both $\pi^*_{z'}(fg)$ and $\pi^*_{g^* z'} f$ are cartesian lifts of $gf$,
 > therefore they must be related by an isomorphism $(\gamma_{f,g})_{z'}$.
 > Uniqueness arguments show that the entire diagram commutes, and we see that $\gamma_{f,g}$ is natural.
-> Since $\underline{\cat B^\mathrm{op}}$ is [[Locally discrete bicategory|locally discrete]], naturality of $\gamma$ is free.
+> Since $\underline{\cat B^\mathrm{op}}$ is [[Locally discrete 2-category|locally discrete]], naturality of $\gamma$ is free.
 > 
 > The [[Notions of 2-functor#^unitor]] for $x \in \cat B_{0}$ is a [[natural isomorphism]]
 > $$

@@ -19,6 +19,11 @@ both for giving proofs and building intuition.
 - [[R-bimonoid]]
 - [[Hopf algebra]]
 
+### Examples
+
+- [[Sweedler's large Hopf algebra]], [[Sweedler's small Hopf algebra]]
+- [[Drinfel'd double of the Taft algebra]]
+
 
 ## Morphisms
 
@@ -38,6 +43,12 @@ both for giving proofs and building intuition.
 - [[Dual R-monoid of an R-comonoid]]
 - [[Restricted dual of an R-monoid]]
 - [[Restricted dual R-bimonoid]]
+
+## Representation theory
+
+- [[Module over an R-monoid]]
+- [[Annihilating coïdeal]]
+- [[Bimonoid and Hopf annihilators]]
 
 #
 ---

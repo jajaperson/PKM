@@ -19,7 +19,7 @@ This is one of two broad approaches for turning something into a category. See a
 | [[Monoid]]            | [[Category]] |
 | [[Group]]             | [[Groupoid]] |
 | [[Set]]               | [[Quiver]]   |
-| [[Monoidal category]] | [[Bicategory]]             |
+| [[Monoidal category]] | [[2-category]]             |
 
 #
 ---

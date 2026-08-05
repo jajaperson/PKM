@@ -5,11 +5,13 @@ tags:
 [[Types of Category]]
 # Posetal Category
 
-A **posetal category** $\cat C$ is both a [[thin category]] and a [[skeletal category]]. #m/def/cat
-Hence posetal categories are precisely [[Posets as categories|posets-as-categories]].
-### Properties
+Let $\cat C$ be a [[thin category|thin]] [[strict category]]. #m/def/cat/evil 
+We call $\cat C$ a <dfn>posetal</dfn> in either of the following equivalent cases
 
-See [[Posets as categories]]
+- $\cat C$ is a [[gaunt category]]
+- $\cat C$ is a [[skeletal category]]
+
+These are precisely those categories arising as [[Posets as categories|posets-as-categories]].
 
 ---
 #state/tidy | #SemBr | #lang/en

@@ -7,7 +7,7 @@ tags:
 [[Things as categories]]
 # Posets as categories
 
-A [[poset]] may be viewed as a [[Posetal category]] (with $a \to b$ denoting $a \leq b$) and vice versa, where
+A [[poset]] may be viewed as a [[posetal category]] (with $a \to b$ denoting $a \leq b$) and vice versa, where
 
 - reflexivity and transitivity are equivalent to identity and composition in the definition of a category, but since we have at most one way of relating $a$ to $b$ this is a [[Thin category]].
 - antisymmetry is equivalent to the condition of being [[Skeletal category]].

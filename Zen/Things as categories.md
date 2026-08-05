@@ -13,7 +13,7 @@ Often this is related to [[oidification]] or [[Categorification]].
 The following characterizes some structure as some single-object category,
 hence relate to [[oidification]].
 
-- [[Monoids as categories]]
+- [[Delooping category|Monoids as categories]]
 - [[Groups as groupoids]]
 
 ## Vertical categorification

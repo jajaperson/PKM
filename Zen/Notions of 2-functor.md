@@ -11,7 +11,7 @@ mathLink-blocks:
 [[2-category theory MOC]]
 # Notions of 2-functor
 
-There are three possible generalizations of [[functor]] to a [[bicategory]].
+There are three possible generalizations of [[functor]] to a [[2-category]].
 The perservation of the composition and unit for 1-morphisms must be witnessed by 2-morphisms, but we are faced with the choice of whether these 2-morphisms should be directed or invertible, and if the latter, in which direction.[^2021]
 
 1. [[#Lax 2-functor]]
@@ -22,7 +22,7 @@ The perservation of the composition and unit for 1-morphisms must be witnessed b
 
 ## Lax 2-functor
 
-A <dfn>lax 2-functor</dfn> $F : \mathfrak{C} \to \mathfrak{D}$ between [[Bicategory|bicategories]] is a generalization of a [[functor]] consisting of #m/def/cat/bi
+A <dfn>lax 2-functor</dfn> $F : \mathfrak{C} \to \mathfrak{D}$ between [[2-category|bicategories]] is a generalization of a [[functor]] consisting of #m/def/cat/2
 
 1. a map $F_{0} : \mathfrak{C}_{0} \to \mathfrak{D}_{0} : A \mapsto F A$;
 2. For every $A, B \in \mathfrak{C}$, a [[functor]] $F_{A,B} : \mathfrak{C}(A,B) \to \mathfrak{C}(F_{0} A , F_{0} B)$;
@@ -52,13 +52,13 @@ for $A \xrightarrow f B \xrightarrow g C \xrightarrow h D$ in $\mathfrak{C}$.
 
 ## Oplax 2-functor
 
-If we reverse all the 2-cells in the definition of a [[#Lax 2-functor|lax 2-functor]] we get an <dfn>oplax 2-functor</dfn>. #m/def/cat/bi
+If we reverse all the 2-cells in the definition of a [[#Lax 2-functor|lax 2-functor]] we get an <dfn>oplax 2-functor</dfn>. #m/def/cat/2
 Equivalently, an oplax 2-functor from $\mathfrak{C} \to \mathfrak{D}$ is a lax 2-functor $\mathfrak{C}^\mathrm{co} \to \mathfrak{D}^\mathrm{co}$,
-where we have invoked the [[Duality of bicategories#^2]].
+where we have invoked the [[Duality of 2-categories#^2]].
 
 ## 2-functor
 
-A (proper) <dfn>2-functor</dfn>[^1] is a [[#Lax 2-functor|lax 2-functor]] such that all compositors and unitors are isomorphisms. #m/def/cat/bi
+A (proper) <dfn>2-functor</dfn>[^1] is a [[#Lax 2-functor|lax 2-functor]] such that all compositors and unitors are isomorphisms. #m/def/cat/2
 Hence it is also an [[#Oplax 2-functor|oplax 2-functor]].
 
 [^1]: Also called a _pseudofunctor_ or _weak 2-functor_.
