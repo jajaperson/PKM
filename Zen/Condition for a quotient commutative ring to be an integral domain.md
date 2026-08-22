@@ -7,7 +7,7 @@ mathLink: $R/I$ for commutative $R$ is an integral domain iff $I$ is prime
 # Condition for a quotient commutative ring to be an integral domain
 
 Let $R$ be a [[commutative ring]] and $I \triangleleft R$ be a proper, nontrivial (two-sided) [[ideal]].
-Then the [[quotient ring]] $R / I$ is an [[integral domain]] iff $I$ is a [[prime ideal]]. #m/thm/ring 
+Then the [[Quotient ring]] $R / I$ is an [[integral domain]] iff $I$ is a [[prime ideal]]. #m/thm/ring 
 
 > [!check]- Proof
 > Assume $R / I$ is an integral domain and let $ab \in I$.

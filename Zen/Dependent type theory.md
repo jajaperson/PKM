@@ -4,6 +4,7 @@ tags:
 aliases:
   - type family
   - fibration
+  - section
 ---
 [[Type theory MOC]]
 # Dependent type theory

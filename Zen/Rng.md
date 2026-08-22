@@ -1,6 +1,8 @@
 ---
 tags:
   - public
+mathLink-blocks:
+  P1: absorption
 ---
 [[Ring theory MOC]]
 # Rng

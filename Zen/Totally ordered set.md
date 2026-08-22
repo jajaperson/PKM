@@ -9,7 +9,7 @@ tags:
 # Totally ordered set
 
 A **totally ordered set** or **connex** is a [[poset]] in which any two elements are in relation. #m/def/order 
-Hence it a set $S$ equipped with a [[Relation set]] $R$ that is
+Hence it a set $S$ equipped with a [[Relation]] $R$ that is
 
 1. **reflexive** — for all $a \in S$, $(a,a) \in R$
 2. **transitive** — if $(a,b) \in R$ and $(b,c) \in R$, then $(a, c) \in R$

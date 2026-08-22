@@ -8,14 +8,14 @@ tags:
 ---
 [[Naïve set theory MOC]]
 # Partially ordered set
-A **poset** or **partially ordered set** is a set $S$ equipped with a [[Relation set]]  $R$
+A **poset** or **partially ordered set** is a set $S$ equipped with a [[Relation]]  $R$
 such that $R$ (viewed here as a set) is #m/def/order
 
 1. **reflexive** — for all $a \in S$, $(a,a) \in R$
 2. **transitive** — if $(a,b) \in R$ and $(b,c) \in R$, then $(a, c) \in R$
 3. **antisymmetric** — if $(a, b) \in R$ and $(b, a) \in R$, then $a = b$
 
-So a poset is a [[Preorder]] with the additional property of antisymmetry.
+So a poset is a [[Proset]] with the additional property of antisymmetry.
 We may also view [[Posets as categories]].
 They are themselves objects in [[Category of posets]].
 If the poset has the additional property of being **total**, i.e. all elements are related in some way, it is a [[Totally ordered set]].

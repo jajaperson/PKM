@@ -2,7 +2,7 @@
 tags:
   - public
 ---
-[[Ring theory MOC]]
+[[Commutative algebra MOC]]
 # Commutative ring
 
 A **commutative ring** $(\mathcal{K}, \cdot, +)$ is a [[ring]] for which the multiplication operation $(\cdot)$ is commutative. #m/def/ring

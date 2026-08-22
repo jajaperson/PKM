@@ -16,7 +16,7 @@ the monomorphisms $s_{1}$ and $s_{2}$ give the same subobject.
 
 ## Preorder of subobjects
 
-Subobjects of $X$ are isomorphism classes in the [[preorder]] or [[thin category]] $\cat{Sub}_{X}$ given by the [[Fibre category]] of [[Displayed category of subobjects]].
+Subobjects of $X$ are isomorphism classes in the [[Proset]] or [[thin category]] $\cat{Sub}_{X}$ given by the [[Fibre category]] of [[Displayed category of subobjects]].
 
 #
 ---

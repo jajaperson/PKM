@@ -4,7 +4,7 @@ tags:
   - public
 ---
 [[2-category theory MOC]]
-# Delooping bicategory
+# Delooping 2-category
 
 In the same way that a [[monoid]] can be viewed as a category with one object,
 a [[monoidal category]] can be viewed as a [[2-category]] with one object.

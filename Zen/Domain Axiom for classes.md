@@ -11,7 +11,7 @@ $$
 (\forall \chood X)(\exists \chood Z)(\forall u)[u \in Z \iff (\exists v)[(u,v) \in X]]
 \end{align*}
 $$
-which is to say, the domain of any [[Relation set]] $X$ exists,
+which is to say, the domain of any [[Relation]] $X$ exists,
 unique by [[Axiom of Extensionality#Axiom of Extensionality for classes|extensionality]],
 and denoted $\opn{dom} X$.
 

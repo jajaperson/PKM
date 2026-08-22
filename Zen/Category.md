@@ -55,6 +55,6 @@ For a larger list, see [[Glossary of categories]].
 ---
 #state/tidy | #SemBr | #lang/en 
 
-[^1]: Without univalence, we get a [[preorder]].
+[^1]: Without univalence, we get a [[Proset]].
 
 [^2]: It turns out this is only works properly for “0-dimensional” theories. Since categories are 1-dimensional, they assemble into a 2-dimensional object called a [[2-category]].

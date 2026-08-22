@@ -70,6 +70,10 @@ The morphisms of interest are [[Module homomorphism|module homomorphisms]] which
 
 - https://agag-lassueur.math.rptu.de/~lassueur/en/teaching/COHOMSS18/CGSS18/Kap2.pdf
 
+## See also
+
+- [[Commutative algebra MOC]]
+
 #
 ---
 #state/develop | #lang/en | #SemBr

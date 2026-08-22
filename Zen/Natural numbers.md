@@ -4,7 +4,7 @@ tags:
 ---
 ## Notation
 
-In these notes, $\mathbb{N}$ will always refer to positive integers, $\mathbb{N}_{0}$ refers to nonnegative integers, and $\mathbb{N}_{i} = \{ n \in \mathbb{N} : n \leq i \}$ for $i \in \mathbb{N}$.
+At some point when I was writing these notes, I switched from using $\mathbb{N}$ to exclude zero to using $\mathbb{N}$ to include zero.
 
 
 #

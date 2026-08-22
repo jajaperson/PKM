@@ -18,7 +18,7 @@ Classical [[propositional logic]] may be axiomatized as a [[Proof system#à la H
     - $\neg[\phi \lor \psi] \dashv \vdash \neg \phi \land \neg \psi$
     - $\neg \phi \lor \neg \psi \dashv\vdash \neg[\phi \land \psi]$
 8. double negation: $\neg \neg \phi \dashv\vdash \phi$
-9. [[law of excluded middle|LEM]]: $\top \vdash \phi \lor \neg \phi$
+9. [[Law of excluded middle|LEM]]: $\top \vdash \phi \lor \neg \phi$
 10. non-contradiction: $\phi \land \neg \phi \vdash \bot$
 11. contraposition: $\phi \Rightarrow \psi \dashv\vdash \neg \psi \Rightarrow \neg \phi$
 12. $\lor$-absorption

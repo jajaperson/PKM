@@ -19,6 +19,7 @@ Compare this with the related universal property of the [[Products and coproduct
 
 ## Construction
 
+### Kuratowski
 Within [[ZF]] the typical model, due to [[Kazimierz Kuratowski]], is as follows
 $$
 \begin{align*}
@@ -27,6 +28,12 @@ $$
 $$
 which satisfies the fundamental property.
 
+### Type theory
+
+In a [[type theory]], it is more typical to define ordered pairs directly, so that if $a : A$ and $b : B$, we can form $(a,b) : A \times B$,
+and moreover if $p : A \times B$, then $\opn{pr}_{1} p : A$ and $\opn{pr}_{2} p : B$.
+The interaction of these rules for introduction and elimination are then subject to further [[η-unicity]] and [[β-computation]] rules. 
+See [[product type]], or the more general [[Σ-type|dependent pair]].
 #
 ---
 #state/develop | #lang/en | #SemBr

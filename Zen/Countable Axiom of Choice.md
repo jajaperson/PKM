@@ -16,7 +16,7 @@ $$
 \\&]
 \end{align*}
 $$
-which is to say, if $B$ is a set and $P \sube \mathbb{N} \times B$ is a [[Total relation|left-total]] [[Relation set]],
+which is to say, if $B$ is a set and $P \sube \mathbb{N} \times B$ is a [[Total relation|left-total]] [[Relation]],
 i.e. relates every $n \in \mathbb{N}$ with at least one $b \in B$,
 then there exists a [[choice function]] that selects such a $b$ for each $n$.
 Thus countable sequences of independent choices are always possible.

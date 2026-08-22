@@ -16,7 +16,7 @@ Some equivalent formulations are #m/def/set/zfc
   (\forall \shood X)\left[(\forall x \in X)(\exists y \in x) \implies \left( \exists f : X \to \bigcup X \right) (\forall A \in X)[f(A) \in A]\right] 
   \end{align*}
   $$
-2. Let $A,B$ be functions and $P \sube A \times B$ be a [[Relation set]].
+2. Let $A,B$ be functions and $P \sube A \times B$ be a [[Relation]].
   If $P$ is [[total relation|left-total]], i.e. relates every $x \in A$ with at least one $y \in B$, then there exists a [[choice function]] that selects such a $y$ for each $x$, i.e.
 $$
 \begin{align*}

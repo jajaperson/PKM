@@ -32,7 +32,7 @@ The differences between type theory and [[Set theory MOC|set theory]] are subtle
 
 - [[Empty type]]
 - [[Unit type]]
-- [[Natural numbers type]]
+- [[Type of natural numbers]]
 - [[Type of booleans]]
 
 ### Type constructors
@@ -55,6 +55,7 @@ graph TD;
 - [[Coproduct type]]
 - [[Identity type]]
     - [[Extensional equality type]]
+    - [[Intensional identity type]]
 
 ### Special kinds of types
 

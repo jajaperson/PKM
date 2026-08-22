@@ -20,7 +20,7 @@ $$
 \end{align*}
 $$
 
-> [!notes]- Proof
+> [!check]- Proof
 > We construct the splitting field by iterating the process of [[adjoining a root to a field]].
 > Let $f(x) \in K[x]$
 > Suppose the statement and bound have been proven for polynomials $g(x) \in K[x]$ with $\deg g < \deg f$.

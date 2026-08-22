@@ -6,7 +6,7 @@ mathLink-blocks:
   E2: symmetry
   E3: transitivity
 ---
-[[Relation set]]
+[[Relation]]
 # Equivalence relation
 An **equivalence relation** is any relation $\sim$ with the properties of
 

@@ -12,7 +12,8 @@ i.e. the smallest possible subring of $T$ containing $R \cup S$. #m/def/ring
 - If $R[S]$ is an [[integral domain]], then its [[field of fractions]] is denoted $R(S)$.
 - The same notation can be used for adjoining a single element, e.g. $R[a]$ or $R(a)$.
 - If the ambient ring $T$ is left unspecified and $S$ is a [[monoid]], one considers the [[Monoid ring]].
-- See also [[polynomial ring]]
+- When no relations are enforced we have a [[polynomial ring]]
+- If $S$ is a submonoid of $R$ then $R[S^{-1}]$ denotes the [[Localization of a commutative ring|localization]] of $R$ at $S$.
 - [[Category rng]]
 #
 ---

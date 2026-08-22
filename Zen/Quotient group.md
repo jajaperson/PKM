@@ -17,7 +17,7 @@ $$
 with the canonical projection
 $$
 \begin{align*}
-\pi : G &\to G / N \\
+\pi : G &\twoheadrightarrow G / N \\
 g &\mapsto g N
 \end{align*}
 $$

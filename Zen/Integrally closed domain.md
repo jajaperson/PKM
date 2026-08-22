@@ -5,7 +5,7 @@ tags:
 [[Integral element]]
 # Integrally closed domain
 
-An [[integral domain]] $R$ with [[field of fractions]] $K = \opn{Frac}(R)$ is **integrally closed** iff $\alpha \in K$ is integral over $R$ iff $\alpha \in R$. #m/def/ring
+An [[integral domain]] $R$ with [[field of fractions]] $K = \opn{Frac}(R)$ is **integrally closed** iff $\alpha \in K$ is [[Integral element|integral]] over $R$ iff $\alpha \in R$. #m/def/ring
 This motivates the **integral closure**
 $$
 \begin{align*}

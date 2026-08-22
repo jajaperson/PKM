@@ -26,6 +26,10 @@ That is, a field is both a [[commutative ring]] and a [[division ring]].
 - [[Condition for a quotient commutative ring to be a field#^C1]]
 - [[A field contains modular arithmetic or the rationals]]
 
+## See also
+
+- Constructively we use [[Heyting field]].
+
 #
 ---
 #state/tidy  | #lang/en | #SemBr

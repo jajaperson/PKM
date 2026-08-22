@@ -9,7 +9,7 @@ mathLink-blocks:
 # Condition for a quotient commutative ring to be a field
 
 Let $R$ be a [[commutative ring]] and $I \trianglelefteq R$ be an [[ideal]].
-Then the [[quotient ring]] $R / I$ is a [[field]] iff $I$ is a [[Maximal ideal]]. #m/thm/ring 
+Then the [[Quotient ring]] $R / I$ is a [[field]] iff $I$ is a [[Maximal ideal]]. #m/thm/ring 
 
 > [!check]- Proof
 > Assume $R / I$ is a field and $I \subsetneq J \trianglelefteq R$.

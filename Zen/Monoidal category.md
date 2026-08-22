@@ -53,7 +53,7 @@ The diagrammatics of a monoidal category are [[Single faced string diagram|singl
 - [[Examples of monoidal categories]]
 - [[Monoidal functor]]
 - [[Monoidal category]]
-- [[Delooping bicategory]]
+- [[Delooping 2-category]]
 #
 ---
 #state/develop | #lang/en | #SemBr

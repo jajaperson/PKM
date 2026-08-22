@@ -10,7 +10,7 @@ The [[isomorphism theorems]] for [[ring|rings]] are expressed as follows
 ## First isomorphism theorem
 
 Let $\varphi : R \to T$ be a [[ring homomorphism]].
-Then the [[quotient ring|quotient]] by the [[Kernel of a ring homomorphism|kernel]] is isomorphic to the image: #m/thm/ring 
+Then the [[Quotient ring|quotient]] by the [[Kernel of a ring homomorphism|kernel]] is isomorphic to the image: #m/thm/ring 
 $$
 \begin{align*}
 \frac{R}{\ker \varphi} \cong \im \varphi \leq T
