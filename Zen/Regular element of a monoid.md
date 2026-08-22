@@ -2,6 +2,8 @@
 date: 2026-08-22
 tags:
   - public
+aliases:
+  - regular element
 ---
 [[Monoid]]
 # Regular element of a monoid

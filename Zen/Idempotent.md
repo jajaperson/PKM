@@ -8,6 +8,8 @@ tags:
 An **idempotent** $e \in R$ of a ring $R$ is an element satisfying $(e)^2 = e$. #m/def/ring
 
 ## Further terminology
+
+- $1$ and $0$ are idempotents, called <dfn>trivial</dfn>.
 - For any such $e$, we automatically have
     $$
     \begin{align*}
@@ -17,6 +19,7 @@ An **idempotent** $e \in R$ of a ring $R$ is an element satisfying $(e)^2 = e$. 
     We call $1-e$ the <dfn>complementary idempotent</dfn> of $e$.
 - Idempotents $e,f$ are called <dfn>orthogonal</dfn> iff $ef = 0$.
     Thus, in particular, $e$ and $1-e$ are orthogonal idempotents.
+    As a result, nontrivial idempotents are [[Zero-divisor|zero-divisors]].
 
 ## Effect on modules
 
@@ -60,6 +63,7 @@ $$
 > \end{align*}
 > $$
 > as required. <span class="QED"/>
+
 
 ## See also
 

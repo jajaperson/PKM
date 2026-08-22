@@ -20,4 +20,4 @@ i.e. $z x = 0$ for some $x \in R \setminus \{ 0 \}$.
 
 #
 ---
-#state/develop | #lang/en | #SemBr
+#state/tidy | #lang/en | #SemBr
