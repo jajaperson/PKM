@@ -9,10 +9,10 @@ The $A$-module **induced** by the $B$-module $V$ is a canonical way of extending
 as formalized by the [[#Universal property]].[^1988]
 We have the adjunction
 
-%% https://q.uiver.app/#q=WzAsMixbMCwwLCJcXGxNb2QgQSJdLFsyLDAsIlxcbE1vZCBCIl0sWzAsMSwiXFxSZXNeQV9CICIsMCx7ImN1cnZlIjotMX1dLFsxLDAsIlxcSW5kXkFfQiIsMCx7ImN1cnZlIjotMX1dLFszLDIsIiIsMCx7ImxldmVsIjoxLCJzdHlsZSI6eyJuYW1lIjoiYWRqdW5jdGlvbiJ9fV1d&macro_url=https%3A%2F%2Fraw.githubusercontent.com%2Fjajaperson%2FPKM%2Frefs%2Fheads%2Fmain%2FVault%2Fpreamble.sty %%
-![[induced-restricted adjunction.svg#invert|250]]
+![[induced-restricted adjunction.svg#invert|https://q.uiver.app/#q=WzAsMixbMCwwLCJcXGxNb2QgQSJdLFsyLDAsIlxcbE1vZCBCIl0sWzAsMSwiXFxSZXNeQV9CICIsMCx7ImN1cnZlIjotMX1dLFsxLDAsIlxcSW5kXkFfQiIsMCx7ImN1cnZlIjotMX1dLFszLDIsIiIsMCx7ImxldmVsIjoxLCJzdHlsZSI6eyJuYW1lIjoiYWRqdW5jdGlvbiJ9fV1d&macro_url=https%3A%2F%2Fraw.githubusercontent.com%2Fjajaperson%2FPKM%2Frefs%2Fheads%2Fmain%2FVault%2Fpreamble.sty|250]]
 
-with the [[Restricted module]] and more generally we can consider [[Change of ring]] along a ring homomorphism.
+with the [[Restricted module]]. 
+More generally we can consider [[Change of ring]] along a ring homomorphism.
 
 ## Universal property
 

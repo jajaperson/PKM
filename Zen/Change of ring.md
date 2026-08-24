@@ -6,10 +6,10 @@ tags:
 [[Module theory MOC]]
 # Change of ring
 
-Suppose $\rho : R \to T$ is a [[ring homomorphism]].
-For any $T$-module $V$, we have a (left) $R$-module $\rho^{*}V$ by <dfn>restriction of scalars</dfn>. Explicitly, $\rho^{*}V$ is the $R$-module with the same underlying abelian group as $V$
+Suppose $\rho : R \to S$ is a [[ring homomorphism]].
+For any $S$-module $V$, we have a (left) $R$-module $\rho^{*}V$ by <dfn>restriction of scalars</dfn>. Explicitly, $\rho^{*}V$ is the $R$-module with the same underlying abelian group as $V$
 and the $R$-action defined by $x v = \rho(x) v$.
-Since any $T$-morphism $V \to W$ becomes an $R$-morphism of $\rho^{*}V \to \rho^{*}W$, we have a “forgetful” [[functor]] $\rho^{*} : \lMod T \to \lMod R$.
+Since any $S$-morphism $V \to W$ becomes an $R$-morphism of $\rho^{*}V \to \rho^{*}W$, we have a “forgetful” [[faithful functor]] $\rho^{*} : \lMod S \to \lMod R$.
 In fact, this functor has both left and right [[Adjoint functor|adjoints]], giving us an adjoint triple
 
 ![[change-of-rings-adjunction.svg#invert|c|https://q.uiver.app/#q=WzAsMixbMCwwLCJcXGxNb2QgUiJdLFsyLDAsIlxcbE1vZCBUIl0sWzAsMSwiXFxyaG9fISIsMSx7ImN1cnZlIjotNH1dLFswLDEsIlxccmhvXyoiLDEseyJjdXJ2ZSI6NH1dLFsxLDAsIlxccmhvXioiLDFdLFs0LDMsIiIsMCx7ImxldmVsIjoxLCJzdHlsZSI6eyJuYW1lIjoiYWRqdW5jdGlvbiJ9fV0sWzIsNCwiIiwwLHsibGV2ZWwiOjEsInN0eWxlIjp7Im5hbWUiOiJhZGp1bmN0aW9uIn19XV0=&macro_url=https%3A%2F%2Fraw.githubusercontent.com%2Fjajaperson%2FPKM%2Frefs%2Fheads%2Fmain%2Fpreamble.sty]]
@@ -24,21 +24,21 @@ When $\rho$ is a [[Frobenius extension]].
 
 ## Extension of scalars
 
-Let $\rho : R \to T$ be a ring homomorphism,
-and let ${}_{T}T_{R}$ denote $T$ regarded as a $(T,R)$-[[bimodule]], where the right action is given by $t \triangleleft x = t \, \rho(x)$.
+Let $\rho : R \to S$ be a ring homomorphism,
+and let ${}_{S}S_{R}$ denote $S$ regarded as a $(S,R)$-[[bimodule]], where the right action is given by $s \triangleleft r = s \, \rho(r)$.
 We define $\rho_!$ from the [[Tensor product of modules over a noncommutative ring#Tensor product of bimodules]] as the functor
 $$
 \begin{align*}
-\rho_{!} := {}_{T}T_{R} \otimes_{R} {?}.
+\rho_{!} := {}_{S}S_{R} \otimes_{R} {?}.
 \end{align*}
 $$
-It follows for an $R$-module $V$, we have the $T$-action
+It follows for an $R$-module $V$, we have the $S$-action
 $$
 \begin{align*}
-x \triangleright (y \otimes v) = \rho(x)y \otimes v
+s_{1} (s_{2} \otimes v) = s_{1}s_{2} \otimes v
 \end{align*}
 $$
-for $x \in T$, $y \in R$, and $v \in V$.
+for $x \in S$, $y \in R$, and $v \in V$.
 ![[extension-of-scalars-unit.svg#invert|c|https://q.uiver.app/#q=WzAsNSxbMiwwLCJcXHJob14qXFxyaG9fIVYiXSxbNCwwLCJWIl0sWzIsMiwiXFxyaG9eKlciXSxbMCwwLCJcXHJob18hViJdLFswLDIsIlciXSxbMSwwLCJcXGV0YV9WIiwyXSxbMSwyLCJmIl0sWzAsMiwiXFxyaG9eKiBmXlxcc2hhcnAiLDIseyJzdHlsZSI6eyJib2R5Ijp7Im5hbWUiOiJkYXNoZWQifX19XSxbMyw0LCJmXlxcc2hhcnAiLDIseyJzdHlsZSI6eyJib2R5Ijp7Im5hbWUiOiJkYXNoZWQifX19XV0=&macro_url=https%3A%2F%2Fraw.githubusercontent.com%2Fjajaperson%2FPKM%2Frefs%2Fheads%2Fmain%2Fpreamble.sty]]
 
 The unit of the adjunction $\rho_{!} \dashv \rho^*$ is the (not necessarily injective) “inclusion,” with components
@@ -50,82 +50,82 @@ v &\mapsto 1 \otimes v.
 $$
 
 > [!check]- Proof of adjunction
-> Suppose $W$ is a $T$-module and $f : V \to \rho^{*}W$ is an $R$-morphism.
+> Suppose $W$ is a $S$-module and $f : V \to \rho^{*}W$ is an $R$-morphism.
 > The right diagram says that for $v \in V$,
 > $$
 > \begin{align*}
 > f(1 \otimes v) = f^\sharp \eta_{V}(v) = f(v).
 > \end{align*}
 > $$
-> which by $T$-linearity uniquely defined $f$. <span class="QED"/>
+> which by $S$-linearity uniquely defined $f$. <span class="QED"/>
 
 ## Coëxtension of scalars
 
-Let $\rho : R \to T$ be a ring homomorphism,
-and let ${}_{R}T$ denote $T$ regarded as a left $R$-module via the action $x \triangleright y = \rho(x)y$.
+Let $\rho : R \to S$ be a ring homomorphism,
+and let ${}_{R}S$ denote $S$ regarded as a left $R$-module via the action $x \triangleright y = \rho(x)y$.
 
-We define the functor $\rho_{*} : \lMod R \to \lMod T$ so that
+We define the functor $\rho_{*} : \lMod R \to \lMod S$ so that
 
-1. the image $\rho_{*}V$ of an $R$-module $V$ is the $T$-module with underlying abelian group $\lMod{R}({}_{R}T,V)$ and $T$-action $t_{1} \triangleright f = t_{2} \mapsto f(t_{2}t_{1})$.[^1]
-2. the image $\rho_{*}f$ of an $R$-morphism $f : V \to W$ is the $T$-morphism with underlying map
+1. the image $\rho_{*}V$ of an $R$-module $V$ is the $S$-module with underlying abelian group $\lMod{R}({}_{R}S,V)$ and $S$-action $s_{1} \triangleright f = s_{2} \mapsto f(s_{2}s_{1})$.[^1]
+2. the image $\rho_{*}f$ of an $R$-morphism $f : V \to W$ is the $S$-morphism with underlying group homomorphism
     $$
     \begin{align*}
-    g\lMod R({}_{R}T, g) : \lMod R({}_{R}T,V) &\to \lMod R({}_{R}T,W) \\
+    \lMod R({}_{R}S, g) : \lMod R({}_{R}S,V) &\to \lMod R({}_{R}S,W) \\
     f &\mapsto g \circ f.
     \end{align*}
     $$
 
-> [!check]- Proof of $T$-linearity
+> [!check]- Proof of $S$-linearity
 > To reduce parentheses, the action $\triangleright$ takes precedence over application of functions.
 > 
-> To see that $\rho_{*}V$ has a valid $T$-action: 
+> To see that $\rho_{*}V$ has a valid $S$-action: 
 > closure follows from
 > $$
 > \begin{align*}
-> t_{1} \triangleright f(r_{1} \triangleright t_{2} + r_{2} \triangleright t_{3}) 
-> &= t_{1} \triangleright f(\rho(r_{1})\, t_{2} + \rho(r_{2})t_{3}) \\
-> &= f(\rho(r_{1}) \, t_{2}t_{1} + \rho(r_{2})t_{3}t_{1}) \\
-> &= r_{1}f(t_{2}t_{1})+r_{2}f(t_{3}t_{1}) \\
-> &=r_{1}(t_{1} \triangleright f)(t_{2}) + r_{2}(t_{1} \triangleright f)(t_{3});
+> s_{1} \triangleright f(r_{1} \triangleright s_{2} + r_{2} \triangleright s_{3}) 
+> &= s_{1} \triangleright f(\rho(r_{1})\, s_{2} + \rho(r_{2})s_{3}) \\
+> &= f(\rho(r_{1}) \, s_{2}s_{1} + \rho(r_{2})s_{3}s_{1}) \\
+> &= r_{1}f(s_{2}s_{1})+r_{2}f(s_{3}s_{1}) \\
+> &=r_{1}(s_{1} \triangleright f)(s_{2}) + r_{2}(s_{1} \triangleright f)(s_{3});
 > \end{align*}
 > $$
 > [[Module#^M4]] follows immediately;
 > [[Module#^M5]] follows from
 > $$
 > \begin{align*}
-> t_{1}t_{2} \triangleright f(t_{3}) 
-> = f(t_{3}t_{1}t_{2})
-> = t_{2} \triangleright f(t_{3}t_{1})
-> = t_{1} \triangleright t_{2} \triangleright f(t_{3});
+> s_{1}s_{2} \triangleright f(s_{3}) 
+> = f(s_{3}s_{1}s_{2})
+> = s_{2} \triangleright f(s_{3}s_{1})
+> = s_{1} \triangleright s_{2} \triangleright f(s_{3});
 > \end{align*}
 > $$
 > [[Module#^M6]] follows from
 > $$
 > \begin{align*}
-> t_{1} \triangleright f_{1}+f_{2}(t_{2}) &= (f_{1}+f_{2})(t_{2}t_{1})
-> = f_{1}(t_{2}t_{1})+f_{2}(t_{2}t_{1}) \\
-> &=  t_{1}\triangleright f_{1}(t_{2}) + t_{1}\triangleright f_{2}(t_{2}) \\
-> &= (t_{1} \triangleright f_{1} + t_{1} \triangleright f_{2})(t_{2});
+> s_{1} \triangleright f_{1}+f_{2}(s_{2}) &= (f_{1}+f_{2})(s_{2}s_{1})
+> = f_{1}(s_{2}s_{1})+f_{2}(s_{2}s_{1}) \\
+> &=  s_{1}\triangleright f_{1}(s_{2}) + s_{1}\triangleright f_{2}(s_{2}) \\
+> &= (s_{1} \triangleright f_{1} + s_{1} \triangleright f_{2})(s_{2});
 > \end{align*}
 > $$
 > [[Module#^M7]] follows from
 > $$
 > \begin{align*}
-> (t_{1}+t_{2}) \triangleright f(t_{3})
-> &= f(t_{3}(t_{1}+t_{2}))
-> = f(t_{2}t_{1}+t_{3}t_{2}) \\
-> &= f(t_{2}t_{1}) + f(t_{3}t_{2}) \\
-> &= t_{1} \triangleright f(t_{3}) + t_{2} \triangleright f(t_{1}).
+> (s_{1}+s_{2}) \triangleright f(s_{3})
+> &= f(s_{3}(s_{1}+s_{2}))
+> = f(s_{2}s_{1}+s_{3}s_{2}) \\
+> &= f(s_{2}s_{1}) + f(s_{3}s_{2}) \\
+> &= s_{1} \triangleright f(s_{3}) + s_{2} \triangleright f(s_{1}).
 > \end{align*}
 > $$
 > 
 > That $\rho_{*}g$ is well-defined and preserved addition follows from the internal-hom of [[Category of abelian groups]].
-> To see that $\rho_{*}g$ preserves the $T$-action,
+> To see that $\rho_{*}g$ preserves the $S$-action,
 > $$
 > \begin{align*}
-> \rho_{*}g (t_{1} \triangleright f)(t_{2})
-> &= g \circ (t_{1} \triangleright f)(t_{2})
-> =  g(f(t_{2}t_{1})) = t_{1} \triangleright (g \circ f)(t_{2})
+> \rho_{*}g (s_{1} \triangleright f)(s_{2})
+> &= g \circ (s_{1} \triangleright f)(s_{2})
+> =  g(f(s_{2}s_{1})) = s_{1} \triangleright (g \circ f)(s_{2})
 > \end{align*}
 > $$
 > as required. <span class="QED"/>
@@ -153,20 +153,20 @@ $$
 > by the $R$-linearity of $f$.
 > 
 > Next we show that $\epsilon_{V}$ is a coünit of adjunction. 
-> Suppose that $W$ is a $T$-module and $f : \rho^* W \to V$ is an $R$-morphism.
+> Suppose that $W$ is a $S$-module and $f : \rho^* W \to V$ is an $R$-morphism.
 > The left diagram says that for $w \in W$ we have
 > $$
 > \begin{align*}
-> f^\flat(w)(1) = \epsilon_{V}f^\flat(w) = f(w) \in \rho_{*}V = \lMod R({}_{R}T, V)
+> f^\flat(w)(1) = \epsilon_{V}f^\flat(w) = f(w) \in \rho_{*}V = \lMod R({}_{R}S, V)
 > \end{align*}
 > $$
-> This determines the $f^\flat(w)$ completely, as for any $t \in T$ we have
+> This determines the $f^\flat(w)$ completely, as for any $s \in S$ we have
 > $$
 > \begin{align*}
-> f^\flat(tw)(1) = t \triangleright f^\flat(w)(1) = f^\flat(w)(t)
+> f^\flat(sw)(1) = s \triangleright f^\flat(w)(1) = f^\flat(w)(s)
 > \end{align*}
 > $$
-> by $T$-linearity. <span class="QED"/>
+> by $S$-linearity. <span class="QED"/>
 
 
 #
