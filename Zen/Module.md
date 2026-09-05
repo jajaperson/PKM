@@ -39,7 +39,7 @@ A module is precisely a [[module object]] in [[Category of abelian groups]].
 
 ## Properties
 
-- [[Module over a K-monoid#Explanation|A module inherits linear structure from the underlying ring]]
+- [[Module over an R-monoid#Explanation|A module inherits linear structure from the underlying ring]]
 
 ## Examples
 

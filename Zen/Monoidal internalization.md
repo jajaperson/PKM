@@ -5,7 +5,7 @@ tags:
 [[Category theory MOC]]
 # Monoidal internalization
 
-Roughly speaking, (monoidal) <dfn>internalization</dfn>[^1] is a process by which algebraic constructions are formulated in the language of the [[Cartesian category]] [[Category of sets]] so that they can be imported into other [[monoidal category|monoidal categories]], dualized, and generalized.
+Roughly speaking, (monoidal) <dfn>internalization</dfn>[^1] is a process by which algebraic constructions are formulated in the language of the [[cartesian category]] [[Category of sets]] so that they can be imported into other [[monoidal category|monoidal categories]], dualized, and generalized.
 
 ## Internalized structures
 

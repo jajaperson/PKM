@@ -15,7 +15,11 @@ $$
 \end{align*}
 $$
 where we note that $\lim_{q \to 1 } (n)_{q} = n$.
-The $q$-analogue of other functions is given by replacing $n$ with $(n)_{q}$, see e.g. [[Gaußian binomial coëfficient]].
+The $q$-analogue of other functions is given by replacing $n$ with $(n)_{q}$.
+
+
+- [[Gaußian binomial coëfficient]]
+- [[q-factorial]]
 
 #
 ---

@@ -15,7 +15,7 @@ The <dfn>category of finite-dimensional vector spaces</dfn>, denoted $\cat{FVect
 
 ## Properties
 
-- $\cat{FVect}_{\mathbb{K}}$ is [[Pivotal monoidal category|pivotal]].
+- $\cat{FVect}_{\mathbb{K}}$ is [[Duality in a monoidal category|pivotal]].
 
 #
 ---

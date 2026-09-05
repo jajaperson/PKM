@@ -20,7 +20,7 @@ Of particular interest are [[Binary linear code|binary linear codes]].
 ## Further notions
 
 - A code is **degenerate** iff some digit is zero for all codewords.
-- $\mathbb{K}_{q}^n$ is equipped with a natural [[Bilinear form#^nondegenerate]] [[Bilinear form#^symmetric]] [[bilinear form]]
+- $\mathbb{K}_{q}^n$ is equipped with a natural [[Self-dual vector space|nondegenerate]] [[Bilinear form#^symmetric]] [[bilinear form]]
   $$
   \begin{align*}
   \vab x \cdot \vab y = \tp{\vab x} \vab y = \sum_{i=1}^n x_{i}y_{i}

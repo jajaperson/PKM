@@ -9,7 +9,7 @@ Let $R$ be a [[ring]].
 The **Jacobson radical** $\opn{Jac}(R)$ is defined as the intersection of the [[Annihilator ideal|annihilators]] of all simple modules #m/def/ring 
 $$
 \begin{align*}
-J(R) = \bigcap_{\text{$M$ simple}} \lAnn R M
+\opn{Jac}(R) = \bigcap_{\text{$M$ simple}} \lAnn R M
 \end{align*}
 $$
 

@@ -13,7 +13,7 @@ tags:
 [[Hopf theory MOC]]
 # Bimonoid and Hopf annihilators
 
-Suppose $\mathcal{H}$ is a [[R-bimonoid]] and $V$ is a left $\mathcal{H}$-[[Module over a K-monoid|module]].
+Suppose $\mathcal{H}$ is a [[R-bimonoid]] and $V$ is a left $\mathcal{H}$-[[Module over an R-monoid|module]].
 The <dfn>bimonoid annihilator</dfn> $\lAnn{\mathcal{H}}^\circ(V)$ is the largest [[biïdeal]] contained in the [[Annihilator ideal|annihilator]] $\lAnn{\mathcal{H}}(V)$,
 and we call $V$ <dfn>bimonoid faithful</dfn> iff $\lAnn{\mathcal{H}}^\circ(V)=0$.
 When $\mathcal{H}$ is a [[Hopf algebra]] we define <dfn>Hopf annihilator</dfn> and <dfn>Hopf faithful</dfn> similarly.[^1]

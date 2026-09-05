@@ -17,7 +17,7 @@ We recover this notion of tensor product as the [[Tensor product of modules over
 
 Let $M, N$ be $\mathcal{K}$-modules.
 The tensor product is a pair consisting of an $\mathcal{K}$-module $M \otimes_{\mathcal{K}} N$ together with an $\mathcal{K}$-[[Multilinear map|bilinear]] map $(\otimes) : M \times N \to M \otimes_{\mathcal{K}} N$
-such any $\mathcal{K}$-bilinear map $\varphi : M \times N \to P$ factorizes uniquely through $(\otimes)$ #m/def/module/comm
+such any $\mathcal{K}$-bilinear map $\varphi : M \times N \to P$ factorizes uniquely through $(\otimes)$ #m/def/module
 
 ![[tensor-product-commutative-ring.svg#invert|https://q.uiver.app/#q=WzAsMyxbMCwwLCJNIFxcdGltZXMgTiJdLFswLDIsIk0gXFxvdGltZXNfe1xcbWF0aGNhbCBLfSBOIl0sWzIsMCwiUCJdLFswLDEsIihcXG90aW1lcykiLDJdLFswLDIsIlxcdmFycGhpIl0sWzEsMiwiXFxleGlzdHMhXFxiYXJcXHZhcnBoaSIsMix7InN0eWxlIjp7ImJvZHkiOnsibmFtZSI6ImRhc2hlZCJ9fX1dXQ==]]
 

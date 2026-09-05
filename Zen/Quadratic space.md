@@ -3,8 +3,8 @@ tags:
   - public
 mathLink-blocks:
   totallyIsotropic: totally isotropic
-  nondegenerate: nondegenerate
   isotropic: isotropic
+  nondegenerate: nondegenerate
 aliases:
   - quadrance
 ---
@@ -34,9 +34,6 @@ Let $b_{q}$ denote the polar form of $q$.
 - An **isometry** $f : (V, q) \to (V', q')$ is a [[linear map]] such that $q'(fv) = q(v)$ for all $v \in V$.
 - A bijective isometry is called an **orthogonal transformation**, and these form the [[Orthogonal group of a quadratic space]]
 
-## Properties
-
-- [[Canonical tensors over a nondegenerate quadratic space]]
 
 ## See also
 

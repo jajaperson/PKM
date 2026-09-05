@@ -11,7 +11,7 @@ tags:
 # Hopf monoid object
 
 A <dfn>Hopf monoid</dfn> $\mathcal{H}$ in a [[symmetric monoidal category]] $\cat C$ is a [[Bimonoid object|bimonoid]] with the additional structure of an <dfn>antipous</dfn>,[^1] 
-an endomorphism $\sigma : \mathcal{H} \to \mathcal{H}$ for which
+an endomorphism $\sigma : \mathcal{H} \to \mathcal{H}$ for which #m/def/cat
 
 ![[antipodal-string.svg#invert|c]]
 

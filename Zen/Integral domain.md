@@ -1,18 +1,19 @@
 ---
 tags:
   - public
+aliases:
+  - null factor law
 ---
 [[Ring]]
 # Integral domain
 
-An **integral domain** is a nonzero [[commutative ring]] with no nonzero [[Zero-divisor|zero-divisors]], #m/def/ring i.e. $ab=0$ iff $a = 0$ or $b = 0$.
-This gives rise the the cancellation property,
-since all nonzero elements are [[Epimorphism|epic]] and [[Monomorphism|monic]]:
-$ab = ac$ and $a \neq 0$ implies $b = c$.
-
-> [!check]- Proof
-> Since $0 = ab - ac = a(b-c)$ and $a \neq 0$, it follows $b - c =0$ and hence $b = c$. 
-> <span class="QED"/>
+An **integral domain** is a nonzero [[commutative ring]] where every element apart from zero is [[Regular element of a monoid|regular]].
+Equivalently it supports the <dfn>null factor law</dfn>
+$$
+\begin{align*}
+xy = 0 \iff x = 0 \lor y = 0.
+\end{align*}
+$$
 
 Note that by moving to the [[Field of fractions]] we can get cancellation in the normal way.
 

@@ -8,7 +8,7 @@ tags:
 
 In a [[R-comonoid]] $\mathcal{A}$, the comultiplication can almost never be the diagonal map, since this is not linear.
 It can however act diagonally on a subset of elements.
-A <dfn>grouplike</dfn> of $\mathcal{A}$ is a _nonzero_ element $x \in \mathcal{A}$ such that $\Delta x = x \otimes x$. #m/def/ralg/hopf 
+A <dfn>grouplike</dfn> of $\mathcal{A}$ is a _nonzero_ element $x \in \mathcal{A}$ such that $\Delta x = x \otimes x$. #m/def/hopf 
 
 ![[grouplike-string.svg#invert|c]]
 

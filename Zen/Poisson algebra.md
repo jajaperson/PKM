@@ -5,7 +5,7 @@ tags:
 [[Algebra theory MOC]]
 # Poisson algebra
 
-A **Poisson algebra** $(A, \cdot, [\cdot,\cdot])$ is an [[K-monoid]] $(A, \cdot)$ and [[Lie algebra]] $(A, [\cdot,\cdot])$ such that the [[Lie algebra|Lie bracket]] (called the **Poisson bracket**) is a [[Derivation on an algebra|derivation]], #m/def/ralg  i.e.
+A **Poisson algebra** $(A, \cdot, [\cdot,\cdot])$ is a [[R-monoid]] $(A, \cdot)$ and [[Lie algebra|Lie $\mathcal{K}$-algebra]] $(A, [\cdot,\cdot])$ such that the [[Lie algebra|Lie bracket]] (called the **Poisson bracket**) is a [[Derivation on an algebra|derivation]], #m/def/ralg  i.e.
 $$
 \begin{align*}
 [x,yz] = [x,y]z + y[x,z]
@@ -21,7 +21,7 @@ $$
 
 ## Examples
 
-- Any [[K-monoid]] with its [[Commutator]] forms a Poisson algebra
+- Any [[R-monoid]] with its [[Commutator]] forms a Poisson algebra
 
 #
 ---

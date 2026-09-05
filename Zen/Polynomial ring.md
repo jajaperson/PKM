@@ -26,7 +26,7 @@ x^n \cdot x^m = x^{n+m}
 \end{align*}
 $$
 The **leading term** of a polynomial is the term $f_{n}x^n$ with the largest exponent $n$,
-and the coëfficient $f_{n}$ is called the **degree** $\deg f$.
+and the coëfficient $f_{n}$ is called the [[Degree of a polynomial|degree]] $\deg f$.
 We write $\deg 0 = -\infty$.
 
 - A polynomial with leading coëfficient one is called a **monic polynomial** (not to be confused with [[Monomorphism|monic]]). ^monic
@@ -65,6 +65,7 @@ which is called the **evaluation map** at $r$.
 - [[The polynomial ring over a field is a Euclidean domain]]
 - [[Hilbert's basis theorem|Polynomial ring over a noetherian ring is noetherian]] (Hilbert's basis theorem)
 - [[Polynomial ring over a UFD is a UFD]]
+- [[Polynomial factor theorem]]
 
 
 

@@ -7,7 +7,7 @@ tags:
 # Coïdeal
 
 Let $\mathcal{C}$ be a [[R-comonoid]].
-A $\mathcal{K}$-[[submodule]] $I \leq_{\mathcal{K}} \mathcal{C}$ is said to be a <dfn>coïdeal</dfn> iff #m/def/ralg/hopf 
+A $\mathcal{K}$-[[submodule]] $I \leq_{\mathcal{K}} \mathcal{C}$ is said to be a <dfn>coïdeal</dfn> iff #m/def/hopf 
 $$
 \begin{align*}
 \Delta(I) \leq_{\mathcal{K}} I \otimes \mathcal{C} + \mathcal{C} \otimes I.

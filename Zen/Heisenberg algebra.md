@@ -24,7 +24,7 @@ $$
 [x,y] = (x,y) z
 \end{align*}
 $$
-which is [[Bilinear form#^nondegenerate]] on $\mathfrak{l}^+ \oplus \mathfrak{l}^{-}$ and $\mathfrak{l}_{n} \oplus \mathfrak{l}_{-n}$ for all $n \in \mathbb{N}$,
+which is nondegenerate on $\mathfrak{l}^+ \oplus \mathfrak{l}^{-}$ and $\mathfrak{l}_{n} \oplus \mathfrak{l}_{-n}$ for all $n \in \mathbb{N}$,
 so one may form bases $(x_i)_{i \in I}$ of $\mathfrak{l}^+$ and $(y_{i})_{i \in I}$ of $\mathfrak{l}^{-}$ satisfying the **Heisenberg commutation relations**
 $$
 \begin{align*}

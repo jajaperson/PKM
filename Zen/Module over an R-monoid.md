@@ -1,15 +1,15 @@
 ---
+mathLink: Module over a $\mathcal{K}$-monoid
 tags:
   - public
 aliases:
   - A module inherits linear structure from the underlying ring
-mathLink: Module over a $\mathbb{K}$-monoid
 ---
 [[Algebra theory MOC]]
-# Module over a $\mathbb{K}$-monoid
+# Module over a $\mathcal{K}$-monoid
 
-Let $A$ be a [[K-monoid]] over $\mathbb{K}$.
-A (left) $A$-[[module]] is a $\mathbb{K}$-[[vector space]] $V$ equipped with a bilinear map
+Let $A$ be a [[R-monoid]] over $\mathbb{K}$.
+A (left) $A$-[[module]] is a $\mathcal{K}$-[[module]] $V$ equipped with a [[Multilinear map|bilinear]] map
 $$
 \begin{align*}
 A \times V &\to V \\
@@ -24,7 +24,7 @@ such that
 which is a curried version of a [[Algebra homomorphism|unital algebra homomorphism]]
 $$
 \begin{align*}
-A \to \End_{\mathbb{K}}(V).
+A \to \End_{\mathcal{K}}(V).
 \end{align*}
 $$
 We also call this a **representation** of $A$ carried by $V$.
@@ -32,26 +32,25 @@ We also call this a **representation** of $A$ carried by $V$.
 ## Properties and further terminology
 
 - $V$ automatically carries a [[Lie algebra representation]] of the [[commutator]] algebra of $A$ and any [[Lie subalgebra]].
-- A [[Submodule]] of $V$ is an [[invariant subspace]] under the action of $A$.
+- A [[submodule]] of $V$ is an [[invariant subspace]] under the action of $A$.
 - A module is [[Simple module|irreducible]] iff it has no proper nontrivial submodules.
 - A module is [[Indecomposable module|indecomposable]] iff it cannot be decomposed into the [[Direct sum of modules|direct sum]] of two nonzero submodules.
-- A [[module isomorphism]] is an [[Equivalence of group representations]].
-- The [[Regular representation]] shows that $A$ is a module over itself.
+- The [[regular representation]] shows that $A$ is a module over itself.
 
 ## Explanation
 
-Since a [[K-monoid]] $A$ over a field $\mathbb{K}$ is itself a ring,
+Since a [[R-monoid]] $A$ is itself a ring,
 it is possible to form a [[module]] $V$ over $A$.
-The action of $\mathbb{K}$ on $A$ and $A$ on $V$ induces an action of $\mathbb{K}$ on $V$,
-thus the module $V$ inherits the $\mathbb{K}$-linear structure of the underlying ring $A$.
-Therefore $V$ is a [[vector space]] over $\mathbb{K}$. 
+The action of $\mathbb{K}$ on $A$ and $A$ on $V$ induces an action of $\mathcal{K}$ on $V$,
+thus the module $V$ inherits the $\mathcal{K}$-linear structure of the underlying ring $A$.
+Therefore $V$ is a $\mathcal{K}$-[[module]]. 
 
 > [!check]- Proof
 > Let $\mathbb{1} \in A$ be the identity element of the associative algebra $A$.
 > Then a distributive and linear field action is given by
 > $$
 > \begin{align*}
-> (\cdot) : \mathbb{K} \times V &\to V \\
+> (\cdot) : \mathcal{K} \times V &\to V \\
 > (\lambda, v) &\mapsto \lambda \mathbb{1} v
 > \end{align*}
 > $$
@@ -61,28 +60,27 @@ Therefore $V$ is a [[vector space]] over $\mathbb{K}$.
 > 1\mathbb{1}v  = v
 > \end{align*}
 > $$
-> satisfying [[Vector space#^V4]]; 
+> satisfying [[Module#^M4]]; 
 > $$
 > \begin{align*}
 > (\mu\lambda) \mathbb{1} v = \mu \mathbb{1} (\lambda \mathbb{1} v)
 > \end{align*}
 > $$
-> satisfying [[Vector space#^V5]]; 
+> satisfying [[Module#^M5]]; 
 > $$
 > \begin{align*}
 > \lambda \mathbb{1} (u + v) = \lambda \mathbb{1} u + \lambda \mathbb{1}v
 > \end{align*}
 > $$
-> satisfying [[Vector space#^V6]]; and
+> satisfying [[Module#^M6]]; and
 > $$
 > \begin{align*}
 > (\mu+\lambda)\mathbb{1} v = \mu \mathbb{1} v + \lambda \mathbb{1}v
 > \end{align*}
 > $$
-> satisfying [[Vector space#^V7]].
+> satisfying [[Module#^M7]].
 > <span class="QED"/>
 
-Such a module coïncides exactly with the notion of a [[Group representation]] of the algebra $A$ over $\mathbb{K}$.
 
 ## See also
 

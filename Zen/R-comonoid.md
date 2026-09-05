@@ -9,7 +9,7 @@ mathLink: $\mathcal{K}$-comonoid
 # $\mathcal{K}$-comonoid
 
 Let $\mathcal{K}$ be a commutative ring.
-A <dfn>$\mathcal{K}$-comonoid</dfn> $\mathcal{A}$ is a [[Comonoid object|comonoid]] in [[Category of modules over a commutative ring]], #m/def/ralg/hopf 
+A <dfn>$\mathcal{K}$-comonoid</dfn> $\mathcal{A}$ is a [[Comonoid object|comonoid]] in [[Category of modules over a commutative ring]], #m/def/hopf 
 and thus consists of the data
 $$
 \begin{align*}

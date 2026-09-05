@@ -8,7 +8,7 @@ tags:
 [[Multilinear map]]
 # Bilinear form
 
-A **bilinear form** $B : V \times V \to \mathbb{K}$ is a [[multilinear map]] from a vector space $V$ to its underlying field $\mathbb{K}$, #m/def/linalg 
+A **bilinear form** $B : V \times V \to \mathcal{K}$ is a [[multilinear map|bilinear]] map from a module $V$ to its ground ring $\mathcal{K}$, #m/def/linalg 
 i.e. linear in both arguments separately
 $$
 \begin{align*}
@@ -20,7 +20,8 @@ $$
 ## Further terminology
 
 - A bilinear form is called **symmetric** iff $B(x,y) = B(y,x)$. ^symmetric
-- A bilinear form is called **nondegenerate** iff $V \to V^* : v \mapsto B(v,-)$ is an isomorphism, equivalently $B(v,w)=0$ for all $w \in V$ implies $v=0$. ^nondegenerate
+- A bilinear form is called <dfn>nondegenerate</dfn> iff $V \to V^* : v \mapsto B(v,-)$ is an isomorphism, equivalently $B(v,w)=0$ for all $w \in V$ implies $v=0$.
+  See [[self-dual vector space]]. ^nondegenerate
 
 ## Properties
 

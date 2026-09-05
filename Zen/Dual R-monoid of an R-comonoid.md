@@ -8,7 +8,7 @@ tags:
 # Dual $\mathcal{K}$-monoid of a $\mathcal{K}$-comonoid
 
 Let $\mathcal{C}$ be a [[R-comonoid]].
-Then the [[Dual module]] $\mathcal{C}^*$ naturally has the structure of a [[R-monoid]]. #m/thm/ralg/hopf 
+Then the [[Dual module]] $\mathcal{C}^*$ naturally has the structure of a [[R-monoid]]. #m/thm/hopf 
 We define the maps
 $$
 \begin{align*}
@@ -34,7 +34,7 @@ where
 
 
 > [!check]- Proof
-> Even though $\mathcal{C}^*$ may not be a true [[dual object]],
+> Even though $\mathcal{C}^*$ may not be a true [[Duality in a monoidal category]],
 > we will use the string diagram notation given there.
 > Left unitality is evident from
 > 
@@ -49,7 +49,7 @@ where
 
 
 One might assume that this dualizes nicely, but unfortunately the category [[Category of modules over a commutative ring]] is not strong enough this.
-If we have true [[dual object|dual objects]] as in [[Category of finite-dimensional vector spaces]], everything falls out automatically by bending wires in string diagrams.
+If we have true [[Duality in a monoidal category|dual objects]] as in [[Category of finite-dimensional vector spaces]], everything falls out automatically by bending wires in string diagrams.
 
 #
 ---

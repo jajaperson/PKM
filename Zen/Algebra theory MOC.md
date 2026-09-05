@@ -12,7 +12,7 @@ Not to be confused with [[Universal algebra]]
 
 ## Objects
 
-See also [[Hopf algebra MOC]] and [[Lie theory MOC]]
+See also [[Hopf theory MOC]] and [[Lie theory MOC]]
 
 - [[R-algebra]] ([[K-algebra]])
     - [[R-monoid]] ([[K-monoid]])
@@ -39,7 +39,7 @@ See also [[Hopf algebra MOC]] and [[Lie theory MOC]]
 
 ## Other structures
 
-- [[Module over a K-monoid]]
+- [[Module over an R-monoid]]
 - [[Module over a Lie algebra]]
 
 #

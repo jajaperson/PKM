@@ -8,7 +8,7 @@ aliases:
 [[Heisenberg algebra]]
 # Natural Heisenerg algebras
 
-Let $\mathfrak{h}$ be a [[Bilinear form#^nondegenerate]] finite-dimensional [[quadratic space]] over $\mathbb{K}$[^char] endowed with an [[Abelian Lie algebra|abelian bracket]],
+Let $\mathfrak{h}$ be a [[self-dual vector space]] over $\mathbb{K}$[^char] endowed with an [[Abelian Lie algebra|abelian bracket]],
 and $\mathfrak{g}_{\mathbb{Z}} = \tilde{\mathfrak{h}}$ and $\mathfrak{g}_{\mathbb{Z} + \frac{1}{2}} = \tilde{\mathfrak{h}}[-1]$ denote [[Affine Lie algebra|untwisted]] and [[Twisted affine Lie algebra|twisted affine Lie algebras]] respectively, which are each [[Triangular Lie algebra|triangular]].
 Then the [[Commutator ideal|commutator ideals]][^1]
 $$

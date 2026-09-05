@@ -15,8 +15,8 @@ In particular, the [[endomorphism ring]] $\End_{R}V$ of a simple module is a [[d
 > they must either be trivial or equal to $V$ and $W$ respectively.
 > If $f \neq 0$ then $\ker f \neq V$ and $\im f \neq 0$, hence $f$ is epic and monic and thus an $R$-module isomorphism. <span class="QED"/>
 
-$\mathbb{K}$ is an [[algebraically closed field]] and $V$ is a [[Module over a K-monoid|module]] over a [[K-monoid]] $A$ over $\mathbb{K}$, there are a few cases where
-one can conclude $\End_{A}V = \mathbb{K}$ consists of homotheties, which is sometimes known as **Schur's first lemma**.
+$\mathbb{K}$ is an [[algebraically closed field]] and $V$ is a [[Module over an R-monoid|module]] over a [[K-monoid]] $A$ over $\mathbb{K}$, there are a few cases where
+one can conclude $\End_{A}V$ consists of homotheties, i.e. is isomorphic to $\mathbb{K}$, which is sometimes known as **Schur's first lemma**.
 Namely
 
 - If $\dim_{\mathbb{K}} V < \aleph_{0}$, by [[All elements of a finite-dimensional unital associative algebra are algebraic]]
@@ -27,10 +27,8 @@ which also rely on the result from [[Division algebra with only algebraic elemen
 
 ## Schur's lemma for unitary group representations
 
-Schur's lemma is a statement about linear maps which “commute” with an [[irrep]].[^kep][^sim]
-
 [^kep]: 2023, [[@keppelerGroupsRepresentations2023|Groups and representations]], p. 31
-[^sim]: 1996, [[@simonRepresentationsFiniteCompact1996|Representations of finite and compact groups]], §II.4, pp. 27–28. The proof offered here is virtually identical, but insists on using ∗-representations for reasons beyond me.
+[^sim]: 1996, [[@simonRepresentationsFiniteCompact1996|Representations of finite and compact groups]], §II.4, pp. 27–28. 
 
 **Schur's lemma, first form •**
 Let $\mathfrak{X} : G \to \mathrm{GL}(V)$ be a finite-dimensional (complex) [[Irrep]]
@@ -61,7 +59,7 @@ T \mathfrak{X}(g) = \mathfrak{Y}(g)T
 $$
 for all $g \in G$,
 then $T = 0$ or $\mathfrak{X}$ and $\mathfrak{Y}$ are [[Unitary equivalence of representations|unitarily equivalent]]. #m/thm/rep
-$T$ is thence called an [[intertwiner]], which is unique up to scalar multiplication. ^2
+$T$ is thence called an [[intertwiner]], which is unique up to scalar multiplication.[^kep][^sim] ^2
 
 > [!check]- Proof
 > Taking the [[Conjugate transpose|Hermitian conjugate]] of both sides gives $\Gamma(g^{-1})T^{\dagger} = T^{\dagger} \tilde{\Gamma}(g^{-1})$ for all $g \in G$,

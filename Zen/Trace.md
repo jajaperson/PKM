@@ -10,10 +10,9 @@ This corresponds to the sum of main diagonal entries in any basis.
 
 ## Properties
 
-- If $\mathbf{A}$ and $\mathbf{B}$ are real/complex $n\times n$ matrices, then $\Tr \mathbf{AB} = \Tr \mathbf{A} \Tr \mathbf{B}$.
-- If $\mathbf{A}$ is nilpotent, $\Tr \mathbf{A} = 0$.
-- $\Tr \mathbf{AB} = \Tr \mathbf{BA}$
-- $\Tr \mathbf{T}^{-1}\mathbf{A}\mathbf{T} = \Tr \mathbf{A}$ for invertible $\mathbf{T}$
+1. If $\mathbf{A}$ is nilpotent, $\Tr \mathbf{A} = 0$. ^P1
+2. The trace of a product is invariant under cyclic permutation of factors, e.g. $\Tr(ABC) = \Tr(BCA)$. ^P2
+3. $\Tr \mathbf{T}^{-1}\mathbf{A}\mathbf{T} = \Tr \mathbf{A}$ for invertible $\mathbf{T}$ ^P3
 
 #
 ---

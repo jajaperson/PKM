@@ -8,7 +8,7 @@ tags:
 # Convolution $\mathcal{K}$-monoid
 
 Suppose $\Red$ is a [[R-comonoid]] and $\Blue$ is a [[R-monoid]].
-Then the [[convolution monoid]] $\Red \multimap \Blue := \lMod{\mathcal{K}}(\Red, \Blue)$ is in fact a [[R-monoid]], #m/thm/ralg/hopf 
+Then the [[convolution monoid]] $\Red \multimap \Blue := \lMod{\mathcal{K}}(\Red, \Blue)$ is in fact a [[R-monoid]], #m/thm/hopf 
 i.e. the multiplication is $\mathcal{K}$-bilinear.
 
 > [!check]- Proof

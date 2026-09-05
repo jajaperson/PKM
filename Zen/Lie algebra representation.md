@@ -5,7 +5,7 @@ tags:
 [[Lie theory MOC]]
 # Lie algebra representation
 
-A **representation** $\pi : \mathfrak{g} \to \mathfrak{gl}(V)$ of a [[Lie algebra]] $\mathfrak{g}$ is a [[Lie algebra homomorphism]] from $\mathfrak{g}$ to the [[commutator]] algebra of the [[Endomorphism ring]] of $V$. #m/def/lie
+A **representation** $\pi : \mathfrak{g} \to \mathfrak{gl}(V)$ of a [[Lie algebra]] $\mathfrak{g}$ is a [[Lie algebra homomorphism]] from $\mathfrak{g}$ to the [[commutator]] algebra of the [[endomorphism ring]] of $V$. #m/def/lie
 Thus for any $X,Y \in \mathfrak{g}$,
 $$
 \begin{align*}

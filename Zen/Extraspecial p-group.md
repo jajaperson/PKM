@@ -4,7 +4,7 @@ tags:
   - public
 ---
 [[p-group]]
-# Extraspecial p-group
+# Extraspecial $p$-group
 
 A [[p-group]] $P$ is called **extraspecial** iff its [[Centre of a group|centre]] $\opn Z(P)$ has order $p$,
 and the quotient $P / Z(P)$ is a nontrivial [[Elementary abelian group|elementary abelian]] $p$-group, #m/def/group 
@@ -23,7 +23,7 @@ $$
 \end{align*}
 $$
 where $E$ is an [[Elementary abelian group]]
-such that the [[Central extension of an abelian group|associated commutator map]] $c_{0}: E \times E \to \mathbb{Z}_{p}$ is a [[Bilinear form#^nondegenerate]] $\mathbb{Z}_{p}$-[[bilinear form]].
+such that the [[Central extension of an abelian group|associated commutator map]] $c_{0}: E \times E \to \mathbb{Z}_{p}$ is a nondegenerate $\mathbb{Z}_{p}$-[[bilinear form]].
 
 > [!check]- Proof
 > Assume $P$ is a $p$-group with $Z(P) \cong \mathbb{Z}_{p}^+$ and $P / Z(P) \cong (\mathbb{Z}_{p}^+)^{n-1}$.

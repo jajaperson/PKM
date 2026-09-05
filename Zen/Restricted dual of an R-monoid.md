@@ -17,7 +17,7 @@ f \otimes g &\mapsto x \otimes y \mapsto (fx)(gy)
 $$
 may not be [[Linear epimorphism|epic]],
 we cannot in general treat $\mu^* : \mathcal{A}^* \to (\mathcal{A} \otimes \mathcal{A})^*$ as a [[Comonoid|comultiplication]] on $\mathcal{A}^*$.
-To remedy this situation, we can construct the <dfn>restricted dual</dfn> as the [[Image and preïmage|preïmage]] #m/def/ralg/hopf 
+To remedy this situation, we can construct the <dfn>restricted dual</dfn> as the [[Image and preïmage|preïmage]] #m/def/hopf 
 $$
 \begin{align*}
 \mathcal{A}^o = (\mu^*)^{-1} \iota (\mathcal{A}^* \otimes \mathcal{A}^*)
@@ -40,7 +40,7 @@ When $\mathcal{A}$ is a finite-dimensional $\mathbb{K}$-monoid, $\iota$ is an is
 ## Representative forms
 
 Over a field $\mathbb{K}$, the restricted dual is exactly the $\mathbb{K}$-vector space of [[Representative form|representative forms]]:
-The subspace of $\mathcal{A}^*$ spanned by the matrix coëfficients of finite-dimensional [[Module over a K-monoid|$\mathcal{A}$-modules]]. #m/thm/ralg/hopf 
+The subspace of $\mathcal{A}^*$ spanned by the matrix coëfficients of finite-dimensional [[Module over an R-monoid|$\mathcal{A}$-modules]]. #m/thm/hopf 
 
 > [!missing]- Proof
 > #missing/proof

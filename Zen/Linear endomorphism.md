@@ -10,7 +10,10 @@ i.e. a [[Linear map]] from a vector space into itself.
 However the terminology is sometimes confused,
 so I will stick with the term **linear endomorphism**.
 
-In functional analysis, the differential operator $D$ is viewed as a linear operator on the vector space of functions.
+
+- [[Similarity transformation]]
+- [[Linear endomorphisms as modules]]
+- [[Characteristic polynomial]]
 
 #
 ---

@@ -23,7 +23,7 @@ a &\mapsto \ln (s_{a}^2)
 \end{align*}
 $$
 which is a [[quadratic form]] independent of $s_{(-)}$.
-The [[Correspondence between quadratic forms and symmetric bilinear forms away from 2|polar form]] of $q$ is the [[Central extension of an abelian group|associated commutator map]] $c_{0}$,
+The [[Quadratic form|polar form]] of $q$ is the [[Central extension of an abelian group|associated commutator map]] $c_{0}$,
 and we have a [[Surjectivity, injectivity, and bijectivity|bijection]] between (arbitrary) central extensions of the above form and quadratic forms on $E$.
 Furthermore, a group $\hat{E}$ is an [[Extraspecial p-group|extraspecial 2-group]] iff it is a central extension of the above form for which $q$ is [[Quadratic space#^nondegenerate]].[^1988] #m/thm/group
 

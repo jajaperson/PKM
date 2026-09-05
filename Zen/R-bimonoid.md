@@ -8,7 +8,7 @@ mathLink: $\mathcal K$-bimonoid
 # $\mathcal{K}$-bimonoid
 
 Let $\mathcal{K}$ be a commutative ring.
-A <dfn>$\mathcal{K}$-bimonoid</dfn> is a [[Bimonoid object|bimonoid]] in [[Category of modules over a commutative ring]], #m/def/ralg/hopf 
+A <dfn>$\mathcal{K}$-bimonoid</dfn> is a [[Bimonoid object|bimonoid]] in [[Category of modules over a commutative ring]], #m/def/hopf 
 and thus at once a [[R-monoid]] and [[R-comonoid]] satisfying the [[Bimonoid object#^compat]], 
 which in [[R-comonoid#Sweedler notation]] read
 $$

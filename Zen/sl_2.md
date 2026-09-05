@@ -35,7 +35,7 @@ $$
 [x_{\alpha_{1}}, x_{-\alpha_{1}}] &= \alpha_{1}
 \end{align*}
 $$
-where we have the [[Bilinear form#^nondegenerate]] [[Invariant bilinear form on a Lie algebra|invariant]]  [[Bilinear form#^symmetric|symmetric bilinear form]] 
+where we have the [[Self-dual vector space|nondegenerate]] [[Invariant bilinear form on a Lie algebra|invariant]] [[Bilinear form#^symmetric|symmetric bilinear form]] 
 $$
 \begin{align*}
 \langle x,y \rangle  &= \Tr xy &
@@ -44,7 +44,7 @@ $$
 \langle \alpha_{1}, x_{\pm \alpha_{1}} \rangle &= \langle x_{\pm \alpha_{1}}, x_{\pm \alpha_{1}} \rangle = 0  
 \end{align*}
 $$
-given by the [[Trace form]] of the [[fundamental representation]],
+given by the [[trace form]] of the [[fundamental representation]],
 making $\opn{\mathfrak{sl}}_{2}\mathbb{K}$ a [[quadratic Lie algebra]].
 
 > [!tip]- Gram matrix
