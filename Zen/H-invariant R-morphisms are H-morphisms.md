@@ -7,7 +7,7 @@ tags:
 [[H-invariant]]
 # $\mathcal{H}$-invariant $\mathcal{K}$-morphisms are $\mathcal{H}$-morphisms
 
-Let $\mathcal{H}$ be a [[Hopf algebra|Hopf $\mathcal{K}$-algebra]] and $\Red, \Blue$ be $\mathcal{H}$-[[Module over an R-monoid|modules]].
+Let $\mathcal{H}$ be a [[Hopf algebra|Hopf $\mathcal{K}$-algebra]] and $\Red, \Blue$ be $\mathcal{H}$-[[A-module|modules]].
 Then the space of [[H-invariant|$\mathcal{H}$-invariants]] $(\Red \multimap \Blue)^\mathcal{H}$ in the [[H-hom module]] 
 is precisely the space of $\mathcal{H}$-[[Module homomorphism|morphisms]]. #m/thm/hopf
 

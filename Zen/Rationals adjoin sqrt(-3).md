@@ -39,7 +39,7 @@ $$
 M_{K} = \frac{2\sqrt{ 3 }}{\pi} < 2
 \end{align*}
 $$
-hence $\Cl K$ is trivial, i.e. $\mathcal{O}_{K}$ is a [[Unique factorization domain|UFD]].
+hence the [[ideal class group]] $\Cl K$ is trivial, i.e. $\mathcal{O}_{K}$ is a [[Unique factorization domain|UFD]].
 
 #
 ---

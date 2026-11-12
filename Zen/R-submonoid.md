@@ -1,13 +1,12 @@
 ---
 tags:
   - public
-aliases:
-  - $\mathbb K$-subring
+mathLink: $\mathcal{K}$-submonoid
 ---
-[[K-monoid]]
-# $\mathbb{K}$-submonoid
+[[R-monoid]]
+# $\mathcal{K}$-submonoid
 
-A **$\mathbb{K}$-submonoid** $B$ of an [[K-monoid]] $A$ is a [[Subalgebra over a field|subalgebra]] $B \leq A$ containing the identity, #m/def/ralg 
+A **$\mathcal{K}$-submonoid** $B$ of a [[R-monoid]] $A$ is a [[R-subalgebra|subalgebra]] $B \leq A$ containing the identity, #m/def/ralg 
 i.e. $B$ is itself an associative algebra; $B \cdot B \sube B$ and $\mathbb{1} \in B$.
 
 ## Properties

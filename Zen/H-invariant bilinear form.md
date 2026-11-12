@@ -7,7 +7,7 @@ tags:
 [[H-invariant]]
 # $\mathcal{H}$-invariant bilinear form
 
-Let $\mathcal{H}$ be a [[Hopf algebra|Hopf $\mathcal{K}$-algebra]] and $V$ be an $\mathcal{H}$-[[Module over an R-monoid|module]].
+Let $\mathcal{H}$ be a [[Hopf algebra|Hopf $\mathcal{K}$-algebra]] and $V$ be an $\mathcal{H}$-[[A-module|module]].
 A [[bilinear form]] $b : V \otimes V \to \mathcal{K}$ is called <dfn>$\mathcal{H}$-invariant</dfn> under the following equivalent conditions #m/def/hopf
 
 1. $\sum_{(x)} b(x_{(1)} v, x_{(2)}w) = \epsilon(x)\,b(v,w)$; ^B1

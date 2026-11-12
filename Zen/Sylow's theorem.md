@@ -1,6 +1,11 @@
 ---
 tags:
   - public
+mathLink-blocks:
+  S1: Sylow's first theorem
+  S2: Sylow's second theorem
+  S3: Sylow's third theorem
+  S4: Sylow's fourth theorem
 ---
 [[Group theory MOC]]
 # Sylow's theorem

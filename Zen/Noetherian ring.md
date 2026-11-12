@@ -9,7 +9,7 @@ mathLink-blocks:
 [[Ring theory MOC]]
 # Noetherian ring
 
-A ring $R$ is called (left) **Noetherian** iff any of the following equivalent conditions hold:[^2022] #m/def/ring 
+A ring $R$ is called (left) <dfn>noetherian</dfn> iff any of the following equivalent conditions hold:[^2022] #m/def/ring 
 
 1. every (left) [[ideal]] $I \trianglelefteq R$ is [[Finitely generated module|finitely generated]] as a (left) $R$-module, i.e. $R$ is a (left) [[Noetherian module]]; ^N1
 2. **(ascending chain condition or ACC)** every increasing sequence $I_{1} \trianglelefteq I_{2} \trianglelefteq \cdots$ of (left) ideals of $R$ has a largest element; ^N2
@@ -82,6 +82,7 @@ Let $R$ be two-sided Noetherian.
 ### Other results
 
 1. Finitely generated modules over a noetherian ring are noetherian ([[Noetherian module#^P2]])
+2. [[A noetherian ring is Dedekind-finite]]
 
 #
 ---

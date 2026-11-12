@@ -58,6 +58,7 @@ See also [[Inner group automorphism]].
 
 - $[e]_{\sim} = \{ e \}$ since $geg^1 = e$ for all $g \in G$.
 - $\hat{g} x = x$ iff $g$ and $x$ commute
+- $xy = yx^y$
 - From above it follows that in an [[Abelian group]] all conjugacy classes are singletons.
 - A conjugacy class is not necessarily a subgroup (since it is either the trivial subgroup $\{ e \}$ or $e \notin [x]_{\sim}$).
 - By the [[Orbit-stabilizer theorem]], $\abs{C(x)} \cdot \abs{[x]_{\sim}} = \abs{G}$.

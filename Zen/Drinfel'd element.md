@@ -4,9 +4,9 @@ tags:
   - public
 ---
 [[Hopf theory MOC]]
-# Tracelike
+# Drinfel'd element
 
-Let $\mathcal{H}$ be a [[Hopf algebra|Hopf $\mathcal{K}$-algebra]]. An invertible element $u \in \mathcal{H}$ is called <dfn>tracelike</dfn>[^1] iff
+Let $\mathcal{H}$ be a [[Hopf algebra|Hopf $\mathcal{K}$-algebra]]. An invertible element $u \in \mathcal{H}$ is called a <dfn>Drinfe'd element</dfn>[^1] iff
 $$
 \begin{align*}
 ux = \sigma^2(x)u
@@ -16,7 +16,7 @@ for all $x \in \mathcal{H}$. #m/def/hopf
 
 ## Properties
 
-- [[Trace form from a tracelike]]
+- [[Trace form from a Drinfel'd element]]
 
 #
 ---

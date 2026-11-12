@@ -65,6 +65,10 @@ $$
 > as required. <span class="QED"/>
 
 
+## Properties
+
+- [[An idempotent unit is 1]]
+
 ## See also
 
 - [[Peirce decomposition]]

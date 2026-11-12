@@ -27,7 +27,7 @@ $$
 Hence, $(\mathbb{Z}_{n}, +, \times)$ constitutes a [[Ring]]. 
 
 ### Quotient ring $\mathbb{Z}_{n}$
-In the case that $n$ is prime, $\mathbb{Z}_{n}$ constitutes an [[field]], which follows from [[A finite integral domain is a field]].
+In the case that $n$ is prime, $\mathbb{Z}_{n}$ constitutes an [[field]], which follows from [[Wedderburn's little theorem]].
 
 - Addition and multiplication are commutative (i.e. $+$ forms an [[Abelian group]], $\times$ forms an [[Abelian group|abelian]] monoid/group)
   $$

@@ -3,6 +3,7 @@ tags:
   - public
 aliases:
   - Coüintal coässociative coälgebra over a commutative ring
+  - $\mathbb{K}$-comonoid
 mathLink: $\mathcal{K}$-comonoid
 ---
 [[Hopf theory MOC]]

@@ -1,7 +1,6 @@
 ---
 date: 2026-08-30
-aliases:
-  - Casimir invariant of a Hopf $\mathbb{K}$-algebra
+mathLink: Casimir invariant of a Hopf $\mathbb{K}$-algebra
 tags:
   - public
 ---

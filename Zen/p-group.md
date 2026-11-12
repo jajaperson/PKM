@@ -4,18 +4,20 @@ tags:
   - public
 aliases:
   - 2-group
+  - $p$-subgroup
 ---
 [[Group theory MOC]]
 # $p$-group
 
-Given a [[Prime number]] $p$, a **$p$-group** $G$ is a [[group]] in which the [[group order|order]] of every element is an $\mathbb{N}_{0}$ power of $p$, #m/def/group i.e. for all $x \in G$
+Given a [[prime number]] $p$, a **$p$-group** $G$ is a [[group]] in which every element is a [[p-element]]
+#m/def/group i.e. for all $x \in G$
 $$
 \begin{align*}
 \abs x= p^n
 \end{align*}
 $$
 for some $n \in \mathbb{N}_{0}$.
-By [[Cauchy's order theorem]], for a [[finite group]] this is equivalent to the [[group order|order]] of $G$ being an $\mathbb{N}_{0}$-power of $p$, i.e.
+By [[Lagrange's theorem]], for a [[finite group]] this is equivalent to the [[group order|order]] of $G$ being a power of $p$, i.e.
 $$
 \begin{align*}
 \abs G = p^n

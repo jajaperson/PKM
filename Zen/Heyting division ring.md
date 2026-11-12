@@ -4,7 +4,7 @@ tags:
   - public
 ---
 [[Constructive ring theory MOC]]
-# Heyting field
+# Heyting division ring
 
 A [[Local ring]] $R$ is a <dfn>Heyting division ring</dfn> iff its canonical [[apartness relation]] is [[Apartness relation#^tight|tight]], #m/def/ring/cons
 or equivalently we have

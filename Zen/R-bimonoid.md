@@ -2,7 +2,9 @@
 date: 2026-05-12
 tags:
   - public
-mathLink: $\mathcal K$-bimonoid
+mathLink: $\mathcal{K}$-bimonoid
+aliases:
+  - $\mathbb{K}$-bimonoid
 ---
 [[Hopf theory MOC]]
 # $\mathcal{K}$-bimonoid

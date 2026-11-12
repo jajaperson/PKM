@@ -8,7 +8,7 @@ aliases:
 [[Types of Category]]
 # Discrete category
 
-A **discrete category** is a [[gaunt category|gaunt]] [[groupoid]], #m/def/cat
+A **discrete category** is a [[Gaunt category|gaunt]] [[groupoid]], #m/def/cat
 i.e. a category with only identity morphisms.
 
 ## Sets as categories

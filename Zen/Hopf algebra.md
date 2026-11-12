@@ -13,7 +13,7 @@ Thus it is a [[R-bimonoid]] $\mathcal{H}$ equipped with an antipous $\sigma : \m
 where in [[R-comonoid#Sweedler notation]] the [[Hopf monoid object#^antipous]] reads
 $$
 \begin{align*}
-\sum_{(x)} \sigma(x_{(1)}) x_{(2)} = \eta \epsilon = \sum_{(x)} x_{(1)} \sigma(x_{(2)}).
+\sum_{(x)} \sigma(x_{(1)}) x_{(2)} = \epsilon(x) = \sum_{(x)} x_{(1)} \sigma(x_{(2)}).
 \end{align*}
 $$
 

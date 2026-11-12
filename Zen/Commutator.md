@@ -53,7 +53,7 @@ See also [[Anticommutator]] and [[Supercommutator]].
 
 1. $[x,yz] = [x,y]z + y[x,z]$ (see above) ^P1
 2. $xy = yx + [x,y]$
-3. Every [[Unital subalgebra]] is a [[Lie subalgebra]] under the commutator.
+3. Every [[R-submonoid]] is a [[Lie subalgebra]] under the commutator.
 
 ## Graded structure
 

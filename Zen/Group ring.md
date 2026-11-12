@@ -79,6 +79,9 @@ If $\mathcal{K} = \mathbb{C}$, then the group ring can be made into a [[Hilbert 
 - [[Idempotent of the complex group ring]]
 - [[Isomorphism between the complex group ring and direct sum of matrix algebras on carriers of irreducible representations]]
 - [[Centre of the group ring]]
+- [[Augmentation ideal]]
+- [[Quotient group ring]]
+- [[Hopf annihilator of a KG-module]]
 
 #
 ---

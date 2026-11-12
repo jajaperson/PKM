@@ -19,9 +19,10 @@ Roughly speaking, (monoidal) <dfn>internalization</dfn>[^1] is a process by whic
 - [[Bimonoid object]], [[Bimonoid morphism]], [[Category of bimonoid objects]]
 - [[Hopf monoid object]], [[Hopf monoid morphism]], [[Category of Hopf monoids]]
 
-### Modules and fiurends
+### Modules and friends
 
-- [[Module object]]
+- [[Module object]], [[Module object morphism|Module morphism]], [[Category of module objects]]
+- [[Comodule object]], [[Comodule morphism]], [[Category of comodule objects]]
 
 #
 ---

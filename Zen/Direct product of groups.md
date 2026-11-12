@@ -27,7 +27,7 @@ The projections $\pi_{i} : G \twoheadrightarrow  G_{i}$ are [[Split epimorphism|
 
 ## Internal direct product
 
-Noting [[#^P3]], a related _internal_ construction occurs when there exist [[normal subgroup|normal subgroups]] $N, M \trianglelefteq G$ such that $N \cap M=\{ e \}$ and $NM = G$. #m/def/group
+Noting [[#^P3]], a related _internal_ construction occurs when there exist [[Complementary subgroups|complementary]] [[normal subgroup|normal subgroups]] $N, M \trianglelefteq G$ such that $N \cap M=\{ e \}$ and $NM = G$. #m/def/group
 This motivates generalisation to the [[Semidirect product]] (both external and internal),
 where only one group need be normal.
 

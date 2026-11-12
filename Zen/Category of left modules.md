@@ -22,6 +22,13 @@ See the special case of [[Category of modules over a commutative ring]].
 
 - This is a [[Bicartesian category]] under the [[direct sum of modules]].
 
+
+## Subcategories
+
+- [[Category of finitely-generated left modules]]
+- [[Category of projective left modules]]
+- [[Category of finitely-generated projective left modules]]
+
 #
 ---
 #state/develop | #lang/en | #SemBr

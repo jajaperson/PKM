@@ -15,7 +15,7 @@ $$
 m \circ f = m \circ g \implies f = g
 \end{align*}
 $$
-In $\Set$ a function is a monic iff it is injective iff it is left-invertible (i.e. [[Split monomorphism|split monic]]), but these are not equivalent in every [[concrete category]], rather:
+In $\Set$ a function is a monic iff it is injective iff[^1] it is left-invertible (i.e. [[Split monomorphism|split monic]]), but these are not equivalent in every [[concrete category]], rather:
 ```mermaid
 graph LR;
   left-invertible ==>|implies| injective ==>|implies| monic
@@ -34,3 +34,5 @@ See the [[Epimorphism#Properties|dual properties]].
 #
 ---
 #state/tidy | #lang/en | #SemBr
+
+[^1]: Assuming [[Law of excluded middle|LEM]].

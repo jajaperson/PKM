@@ -1,6 +1,8 @@
 ---
 tags:
   - public
+aliases:
+  - prime characteristic
 ---
 [[Field theory MOC]]
 # Field of prime characteristic

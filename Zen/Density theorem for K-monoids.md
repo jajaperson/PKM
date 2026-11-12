@@ -7,7 +7,7 @@ tags:
 [[Representation theory MOC]]
 # Density theorem for $\mathbb{K}$-monoids
 
-Suppose $\mathbb{K}$ is algebraically closed.
+Suppose $\mathbb{K}$ is [[Algebraically closed field|algebraically closed]].
 Let $\mathcal{A}$ be a finite-dimensional $\mathbb{K}$-monoid, and $V$ be a [[simple module]] over $\mathcal{A}$.
 Then the representation $\mathcal{A} \to \End_{\mathbb{K}}V$ afforded by $\mathcal{A}$ is [[Surjectivity, injectivity, and bijectivity|surjective]].[^2011] #m/thm/rep 
 

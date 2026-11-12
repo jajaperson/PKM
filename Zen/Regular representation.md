@@ -3,7 +3,7 @@ tags:
   - public
 aliases: regular module
 ---
-[[Module over an R-monoid]]
+[[A-module]]
 # Regular representation
 
 The **regular representation** $\Lambda : A \to \End(A)$ of an [[K-monoid]] $A$ is a natural [[Representation]] of $A$ carried by itself, where
@@ -12,7 +12,7 @@ $$
 \Lambda(a)b = a b
 \end{align*}
 $$
-Thus every [[K-monoid]] is a [[Module over an R-monoid|module]] ${}_{A}A$ over itself.
+Thus every [[K-monoid]] is a [[A-module|module]] ${}_{A}A$ over itself.
 
 
 #

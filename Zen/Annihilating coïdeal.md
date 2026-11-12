@@ -6,7 +6,7 @@ tags:
 [[Hopf theory MOC]]
 # Annihilating coïdeal
 
-Let $\mathcal{H}$ be a [[R-bimonoid]] and $V,W$ be [[Module over an R-monoid|$\mathcal H$-modules]].
+Let $\mathcal{H}$ be a [[R-bimonoid]] and $V,W$ be [[A-module|$\mathcal H$-modules]].
 If $I \leq_{\mathcal{K}} \mathcal{H}$ is a [[coïdeal]] such that $I V = 0$ and $WV = 0$,
 then $I (V \otimes W) = 0$.
 

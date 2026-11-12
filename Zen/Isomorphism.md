@@ -3,6 +3,8 @@ aliases:
   - iso
 tags:
   - public
+mathLink-blocks:
+  P1: 2-out-of-3 property
 ---
 [[Morphism]]
 # Isomorphism
@@ -22,7 +24,18 @@ graph LR;
   mopic["monic and epic"]
   isomorphism ==>|implies| bijection ==>|implies| mopic
 ```
-Consider, for example, a bijective [[Continuity|continuous map]] that are not [[homeomorphism]].
+Consider, for example, a bijective [[Continuity|continuous map]] that is not a [[homeomorphism]].
+
+## Properties
+
+1. <dfn>2-out-of-3 property</dfn>:  If two of $\{f,g,gf\}$ are isomorphisms, then all three are isomorphisms ^P1
+
+> [!check]- Proof
+> The [[#^P1]] is obvious when the given isomorphisms are $f,g$.
+> In case $f$ and $gf$ are isomorphisms then $g$ is split epic by $gf(gf)^{-1} = 1$,
+> and split monic by $f(fg)^{-1}g = f(gf)^{-1} gf f^{-1} = ff^{-1} = 1$.
+> The third case is symmetric.
+> This completes the proof of the [[#^P1]]. <span class="QED"/>
 
 
 #

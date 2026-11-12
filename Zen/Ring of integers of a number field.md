@@ -16,7 +16,7 @@ Then the [[Algebraic integer|ring of integers]] $\mathcal{O}_{K}$ is a [[Dedekin
 > 
 > Now let $\mathfrak{p} \triangleleft \mathcal{O}_{K}$ be a nonzero prime ideal.
 > It follows from [[The ring of integers of a number field forms a lattice#^C1]] that $\mathcal{O}/\mathfrak{p}$ is finite,
-> and [[A finite integral domain is a field]], thus $\mathfrak{p}$ is maximal since [[Condition for a quotient commutative ring to be a field]].
+> and [[Wedderburn's little theorem]], thus $\mathfrak{p}$ is maximal since [[Condition for a quotient commutative ring to be a field]].
 > Therefore, $\mathcal{O}_{K}$ has [[Krull dimension of an integral domain|Krull dimension]] $\dim \mathcal{O}_{K} = 1$.
 > 
 > Since the ring of integers is automatically integrally closed, it follows $\mathcal{O}_{K}$ is Dedekind. <span class="QED"/>

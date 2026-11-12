@@ -11,19 +11,19 @@ and the quotient $P / Z(P)$ is a nontrivial [[Elementary abelian group|elementar
 so if $\abs P = p^n$
 $$
 \begin{align*}
-\opn Z(P) &= [P,P] \cong \mathbb{Z}^+_{p} \\
-P / \opn Z(P) &\cong (\mathbb{Z}_{p}^+)^{n-1}
+\opn Z(P) = [P,P] &\cong p \\
+P / \opn Z(P) &\cong p^{n-1}
 \end{align*}
 $$
 where $[P,P]$ is the [[commutator subgroup]] of $P$.
 Equivalently, $P$ is a [[Central extension of an abelian group|central extension]] of the form
 $$
 \begin{align*}
-1 \to \mathbb{Z}_{p}^+ \hookrightarrow P \twoheadrightarrow E \to 1
+1 \to p \hookrightarrow P \twoheadrightarrow E \to 1
 \end{align*}
 $$
 where $E$ is an [[Elementary abelian group]]
-such that the [[Central extension of an abelian group|associated commutator map]] $c_{0}: E \times E \to \mathbb{Z}_{p}$ is a nondegenerate $\mathbb{Z}_{p}$-[[bilinear form]].
+such that the [[Central extension of an abelian group|associated commutator map]] $c_{0}: E \times E \to p$ is a nondegenerate $p$-[[bilinear form]].
 
 > [!check]- Proof
 > Assume $P$ is a $p$-group with $Z(P) \cong \mathbb{Z}_{p}^+$ and $P / Z(P) \cong (\mathbb{Z}_{p}^+)^{n-1}$.

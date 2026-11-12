@@ -26,7 +26,7 @@ For a group element $a \in G$, $a^i = a^j$ iff either: #m/thm/group
 
 ## Corollary
 
-It immediately follows that $a^k = a$ implies $\abs a$ divides $k$.
+It immediately follows that $a^k = e$ implies $\abs a$ divides $k$.
 
 #
 ---

@@ -37,9 +37,9 @@ See also [[Hopf theory MOC]] and [[Lie theory MOC]]
 
 - [[Tensor product of algebras]]
 
-## Other structures
+## Representation theory
 
-- [[Module over an R-monoid]]
+- [[A-module]]
 - [[Module over a Lie algebra]]
 
 #

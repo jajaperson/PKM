@@ -4,10 +4,10 @@ tags:
   - public
 mathLink: Tracelike from an $\mathrm{R}$-matrix
 ---
-[[Tracelike]]
+[[Drinfel'd element]]
 # Tracelike from an $\mathrm{R}$-matrix
 
-Let $\mathcal{H}$ be an [[Autonomous Hopf monoid|autonomous]] [[Hopf algebra|Hopf $\mathbb{K}$-algebra]], [[Quasitriangular K-bimonoid|quasitriangular]] with $\mathrm{R}$-matrix and inverse
+Let $\mathcal{H}$ be an [[Autonomous Hopf monoid|autonomous]] [[Hopf algebra|Hopf $\mathbb{K}$-algebra]], [[Quasitriangular R-bimonoid|quasitriangular]] with $\mathrm{R}$-matrix and inverse
 $$
 \begin{align*}
 R &= \sum_{i}\alpha_{i} \otimes \beta_{i}, 
@@ -27,7 +27,7 @@ $$
 u^{-1} = \sum_{i} S^{-1}(\delta_{i})\gamma_{i},
 \end{align*}
 $$
-moreover $u$ makes $\mathcal{H}$ a [[Tracelike]], #m/thm/hopf  i.e.
+moreover $u$ is a [[Drinfel'd element]], #m/thm/hopf  i.e.
 $$
 \begin{align*}
 ux = \sigma^2(x)u

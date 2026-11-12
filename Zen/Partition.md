@@ -11,4 +11,4 @@ where each chunk is taken as an equivalence class.
 
 #
 ---
-#state/stub  | #lang/en | #SemBr | #to/complete 
+#state/tidy  | #lang/en | #SemBr 

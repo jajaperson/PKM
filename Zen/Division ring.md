@@ -5,7 +5,7 @@ tags:
 [[Ring]]
 # Division ring
 
-A **division ring**[^de][^alt] is a [[ring]] in which every nonzero element is a [[Unit|multiplicative unit]].
+A **division ring**[^de][^alt] is a [[ring]] in which every element apart from zero is a [[Unit|multiplicative unit]].
 Every such ring is [[Simple ring|simple]].
 See also [[Division algebra]].
 

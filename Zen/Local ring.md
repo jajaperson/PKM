@@ -33,7 +33,9 @@ $$
 > Finally, note that if $a-b$ is a unit, then so too is $b-a=-(a-b)$, as the product of units.
 > Thus [[Apartness relation#^sym]] also holds. <span class="QED"/>
 
+## Properties
 
+- [[A local ring is Dedekind-finite]]
 
 #
 ---

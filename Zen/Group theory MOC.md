@@ -54,7 +54,9 @@ aliases:
 - [[Subgroup]] (subobjects)
   - [[Cyclic subgroup]]
   - [[Normal subgroup]]
+  - [[Hall subgroup]], [[Sylow p-subgroup]]
   - [[Core of a subgroup]]
+- [[Product of group subsets]]
 
 ### Commutation
 

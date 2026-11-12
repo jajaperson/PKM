@@ -8,7 +8,7 @@ tags:
 # $\mathcal{H}$-invariant
 
 Let $\mathcal{H}$ be a [[R-bimonoid]]
-and $V$ be an $\mathcal{H}$-[[Module over an R-monoid|module]].
+and $V$ be an $\mathcal{H}$-[[A-module|module]].
 An <dfn>$\mathcal{H}$-invariant</dfn> is an element $v \in V$ for which
 $$
 \begin{align*}

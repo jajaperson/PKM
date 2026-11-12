@@ -2,7 +2,7 @@
 tags:
   - public
 ---
-[[Binomial expansion]]
+[[q-analogue]]
 # Gaußian binomial coëfficient
 
 The **Guaßian binomial coëfficient** is a [[q-analogue]] of the [[Binomial expansion|binomial coëfficient]],
@@ -17,6 +17,16 @@ $$
 > [!code] Mathematica
 > The Gaußian binomial coëfficient ${n \choose d}_{q}$ may be generated in [[Wolfram Mathematica]] with `QBinomial[n,d,q]`.
 
+## Quantum binomial expansion
+
+Let $\mathcal{A}$ be a [[K-monoid]], and $x,y \in \mathcal{A}$ be such that $yx = qxy$ for some $q \in \mathbb{K}$.
+Then
+$$
+(x+y)^n = \sum_{k=0}^n {n \choose k}_{q} x^{n-k} y^k
+$$
+
+> [!missing]- Proof
+> #missing/proof 
 
 #
 ---

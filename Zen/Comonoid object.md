@@ -59,7 +59,7 @@ $$
 
 ## See also
 
-- [[Comonoid morphism]]
+- [[Comonoid morphism]], [[Category of comonoid objects]]
 - [[Tensor product of (co)monoids|Tensor product of comonoids]]
 
 #

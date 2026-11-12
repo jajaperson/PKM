@@ -16,7 +16,7 @@ tags:
 #### From groups
 
 - [[Group action orbital|Orbital digraph]]
-- [[Cayley digraph]]
+- [[Cayley quiver]]
 
 ## Morphisms
 

@@ -4,7 +4,7 @@ tags:
 ---
 [[Tests for series divergence]]
 # Ratio test for absolute convergence
-The **ratio test** for [[Absolute and conditional convergence|absolute divergence]] of infinite series $\sum_{ n = 1 }^{ \infty } a_{n}$
+The **ratio test** for [[Absolute and conditional convergence|absolute convergence]] of infinite series $\sum_{ n = 1 }^{ \infty } a_{n}$
 uses the limit of the magnitude of the ratio of subsequent terms in a series
 to bound the (absolute) series [[Geometric series|geometrically]]
 and therefore deduce absolute convergence.

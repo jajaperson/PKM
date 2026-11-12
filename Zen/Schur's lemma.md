@@ -15,7 +15,7 @@ In particular, the [[endomorphism ring]] $\End_{R}V$ of a simple module is a [[d
 > they must either be trivial or equal to $V$ and $W$ respectively.
 > If $f \neq 0$ then $\ker f \neq V$ and $\im f \neq 0$, hence $f$ is epic and monic and thus an $R$-module isomorphism. <span class="QED"/>
 
-$\mathbb{K}$ is an [[algebraically closed field]] and $V$ is a [[Module over an R-monoid|module]] over a [[K-monoid]] $A$ over $\mathbb{K}$, there are a few cases where
+$\mathbb{K}$ is an [[algebraically closed field]] and $V$ is a [[A-module|module]] over a [[K-monoid]] $A$ over $\mathbb{K}$, there are a few cases where
 one can conclude $\End_{A}V$ consists of homotheties, i.e. is isomorphic to $\mathbb{K}$, which is sometimes known as **Schur's first lemma**.
 Namely
 

@@ -24,10 +24,21 @@ graph TD
     ACField --> Field
 
     Division[Division ring]:::internal-link
+    Local[Local ring]:::internal-link
+    Field --> Division --> Local --> Dfinite --> Ring
+    Dfinite[Dedekind-finite]:::internal-link
+    
+    Semisimple[Semisimple ring]:::internal-link
+    Artinian[Artinian ring]:::internal-link
+    Noetherian[Noetherian ring]:::internal-link
+    Division --> Semisimple --> Artinian --> Noetherian --> Dfinite
+    
     Simple[Simple ring]:::internal-link
     PIR[Principal ideal ring]:::internal-link
-    Noetherian[Noetherian ring]:::internal-link
-    Field --> Division --> Simple --> PIR --> Noetherian --> Ring
+    Division --> Simple --> PIR --> Noetherian
+    
+    Cancellative[Cancellative ring]:::internal-link
+    Division --> Cancellative --> Dfinite
 
     EDomain[Euclidean domain]:::internal-link
     PID[Principal ideal domain]:::internal-link
@@ -42,7 +53,8 @@ graph TD
     GCDDomain[GCD domain]:::internal-link
     IDomain[Integral domain]:::internal-link
     Commutative[Commutative ring]:::internal-link
-    PID --> UFD --> GCDDomain --> IDomain --> Commutative --> Ring
+    IDomain --> Cancellative
+    PID --> UFD --> GCDDomain --> IDomain --> Commutative --> Dfinite
 
     Ring:::internal-link
     Rng:::internal-link
@@ -81,11 +93,13 @@ graph TD
 - [[Subrng]], [[Subring]], [[Field extension]]
 - [[Ideal]], [[Quotient ring]]
 
+
 ## Related
 
 - [[Module theory MOC]]
 - [[Field theory MOC]]
 - [[Algebraic number theory MOC]]
+- [[Constructive ring theory MOC]]
 
 
 #

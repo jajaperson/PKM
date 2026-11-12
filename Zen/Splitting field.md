@@ -86,6 +86,9 @@ $$
 > Then $K(\alpha_{i})_{i \in I}$ is the splitting field of $h(x)$,
 > and indeed is the only such field contained in $F$ since $\alpha_{i}$ are the only roots of $h(x)$ in $F$, proving [[#^P1]] <span class="QED"/>
 
+## See also
+
+- [[Splitting field of a K-monoid]]
 
 #
 ---

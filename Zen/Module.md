@@ -31,7 +31,7 @@ This small change has far-reaching implications,
 for example the existence of [[Torsion]].
 
 [^lr]: If $R$ is a [[commutative ring]] the concepts of left- and right-modules coïncide, but otherwise there is a distinction between left- and right-scalar multiplication.
-A module is precisely a [[module object]] in [[Category of abelian groups]].
+A module is precisely a [[Module object]] in [[Category of abelian groups]].
 
 ## Further terminology
 
@@ -39,13 +39,18 @@ A module is precisely a [[module object]] in [[Category of abelian groups]].
 
 ## Properties
 
-- [[Module over an R-monoid#Explanation|A module inherits linear structure from the underlying ring]]
+- [[A-module#Explanation|A module inherits linear structure from the underlying ring]]
 
 ## Examples
 
 - [[Vector space]]
 - Let $I \trianglelefteq R$ be an [[ideal]]. Then $I$ is an $R$-submodule of $R$.
 - Let $T:R$ be a [[ring extension]]. Then $T$ is an $R$-module.
+
+## See also
+
+- [[Module object]]
+- [[Comodule object]]
 
 #
 ---

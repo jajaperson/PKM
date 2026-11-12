@@ -10,24 +10,20 @@ aliases:
 [[Hopf theory MOC]]
 # Quasitriangular $\mathcal{K}$-bimonoid
 
-A <dfn>quasitriangular $\mathcal{K}$-bimonoid</dfn> is a [[R-bimonoid]] $\mathcal{H}$ equipped with an invertible element $R \in (\mathcal{H} \otimes \mathcal{H})^\times$ called the <dfn>universal $\mathrm{R}$-matrix</dfn>, such that #m/def/hopf 
+A <dfn>quasitriangular $\mathcal{K}$-bimonoid</dfn> is an  [[Almost-cocommutative R-bimonoid|almost-cocommutative]] [[R-bimonoid]] $\mathcal{H}$ for which the element $R \in (\mathcal{H} \otimes \mathcal{H})^\times$ additionally satisfies #m/def/hopf 
 $$
 \begin{align*}
-R \Delta (x) &= \Delta^\mathrm{op}(x) R, 
-& (\Delta \otimes \mathcal{H})R &= R_{13}R_{23}, &
+(\Delta \otimes \mathcal{H})R &= R_{13}R_{23}, &
 & (\mathcal{H} \otimes \Delta)R = R_{13}R_{12}
 \end{align*}
 $$
 which in strings says
 
-
-![[quasitriangular-1-string.svg#invert|c]]
-
 ![[quasitriangular-2-string.svg#invert|c]]
 
 ![[quasitriangular-3-string.svg#invert|c]]
 
-Such an element satisfies the <dfn>Yang-Baxter equation</dfn>
+Such an $R$ is called the <dfn>universal $\mathrm{R}$-matrix</dfn> and can be shown to satisfy the <dfn>Yang-Baxter equation</dfn>
 
 $$
 \begin{align*}
@@ -46,7 +42,7 @@ which in strings says
 
 ## Properties
 
-- [[Tracelike from an R-matrix]]
+- [[Drinfel'd element from an R-matrix]]
 
 #
 ---

@@ -20,8 +20,7 @@ since the epimorphism [[Split epimorphism|splits]] (in fact all split extensions
 ## Internal semidirect product
 
 The simpler characterization is for the internal construction.
-Let $N \trianglelefteq G$ and $A \leq G$ be subgroups, the first of which is normal,
-such that $N \cap H = \{ e \}$ and $NH = G$.
+Let $N \trianglelefteq G$ and $A \leq G$ be [[complementary subgroups]], the first of which is normal.
 Then $G$ is the **internal semidirect product** $N \rtimes A$. #m/def/group
 
 ## External semidirect product

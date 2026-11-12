@@ -41,7 +41,7 @@ This is equivalent to any of the following[^2011]
 > it follows from [[Direct sum of chain complexes#^P1]] that [[#^P3]] implies [[#^P4]].
 > 
 > Noting that being a [[module epimorphism]] is the same as being a regular epimorphism,
-> and that the latter must be preserved by exact functors, it is clear that [[#^P4]] implies [[#^P3]]. <span class="QED"/>
+> and that the latter must be preserved by exact functors, it is clear that [[#^P4]] implies [[#^P1]]. <span class="QED"/>
 
 
   [^2011]: 2011\. [[Sources/@etingofIntroductionRepresentationTheory2011|Introduction to representation theory]], §8.1, pp. 205–332

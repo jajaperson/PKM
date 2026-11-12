@@ -28,7 +28,7 @@ That is, a field is both a [[commutative ring]] and a [[division ring]].
 
 ## See also
 
-- Constructively we use [[Heyting field]].
+- Constructively we use [[Heyting division ring]].
 
 #
 ---

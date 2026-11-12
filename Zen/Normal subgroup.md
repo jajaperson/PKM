@@ -45,6 +45,7 @@ A finite group with no non-trivial normal subgroup is called a [[Simple group]].
 2. As a consequence of the above property, a normal subgroup $N \trianglelefteq G$ may be used to form a [[Quotient group]] $G / N$
     Indeed this construction is only possible if a subgroup is normal.
 3. [[The intersection of normal subgroups is a normal subgroup]].
+4. [[Generated subgroup normality criterion]]
 
 #
 ---

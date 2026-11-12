@@ -32,7 +32,7 @@ See [[Category of left modules]].
 #### By ring
 
 - [[Module over a commutative ring]]
-- [[Module over an R-monoid]]
+- [[A-module]]
 - [[Vector space]] (module over a field)
 
 

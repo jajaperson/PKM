@@ -4,7 +4,7 @@ tags:
   - public
 ---
 [[Tensor product of modules over a commutative ring]]
-# Tensor product of $\mathcal{K}$-linear maps
+# $\mathcal{K}$-tensor product of linear maps
 
 Suppose $f : V_{1} \to V_{2}$ and $g : W_{1} \to W_{2}$ are $\mathcal{K}$-linear maps.
 Then there is a unique $\mathcal{K}$-linear map $f \otimes g : V_{1} \otimes W_{1} \to V_{2} \otimes W_{2}$, 

@@ -10,7 +10,7 @@ Let $\varphi(x,y)$ be a [[Class function]], i.e. a [[predicative formula]] such 
 Then,
 $$
 \begin{align*}
-(\forall \shood A)(\exists \shood B)[y \in B \iff (\exists x \in A)\varphi(x,y)]
+(\forall \shood A)(\exists \shood B)(\forall y) [y \in B \iff (\exists x \in A)\varphi(x,y)]
 \end{align*}
 $$
 which is to say, the image of a set under a mapping is a set.

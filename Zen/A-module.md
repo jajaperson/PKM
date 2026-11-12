@@ -1,18 +1,18 @@
 ---
-mathLink: Module over a $\mathcal{K}$-monoid
+mathLink: $\mathcal{A}$-module
 tags:
   - public
 aliases:
   - A module inherits linear structure from the underlying ring
 ---
-[[Algebra theory MOC]]
+[[R-monoid theory MOC]]
 # Module over a $\mathcal{K}$-monoid
 
-Let $A$ be a [[R-monoid]] over $\mathbb{K}$.
-A (left) $A$-[[module]] is a $\mathcal{K}$-[[module]] $V$ equipped with a [[Multilinear map|bilinear]] map
+Let $\mathcal{A}$ be a [[R-monoid]] over $\mathbb{K}$.
+A (left) $\mathcal{A}$-[[module]] is a $\mathcal{K}$-[[module]] $V$ equipped with a [[Multilinear map|bilinear]] map
 $$
 \begin{align*}
-A \times V &\to V \\
+\mathcal{A} \times V &\to V \\
 (a,v) &\mapsto a \cdot v
 \end{align*}
 $$
@@ -24,25 +24,25 @@ such that
 which is a curried version of a [[Algebra homomorphism|unital algebra homomorphism]]
 $$
 \begin{align*}
-A \to \End_{\mathcal{K}}(V).
+\mathcal{A} \to \End_{\mathcal{K}}(V).
 \end{align*}
 $$
-We also call this a **representation** of $A$ carried by $V$.
+We also call this a <dfn>representation</dfn> of $\mathcal{A}$ carried by $V$.
 
 ## Properties and further terminology
 
-- $V$ automatically carries a [[Lie algebra representation]] of the [[commutator]] algebra of $A$ and any [[Lie subalgebra]].
-- A [[submodule]] of $V$ is an [[invariant subspace]] under the action of $A$.
+- $V$ automatically carries a [[Lie algebra representation]] of the [[commutator]] algebra of $\mathcal{A}$ and any [[Lie subalgebra]].
+- A [[submodule]] of $V$ is an [[invariant subspace]] under the action of $\mathcal{A}$.
 - A module is [[Simple module|irreducible]] iff it has no proper nontrivial submodules.
 - A module is [[Indecomposable module|indecomposable]] iff it cannot be decomposed into the [[Direct sum of modules|direct sum]] of two nonzero submodules.
-- The [[regular representation]] shows that $A$ is a module over itself.
+- The [[regular representation]] shows that $\mathcal{A}$ is a module over itself.
 
 ## Explanation
 
-Since a [[R-monoid]] $A$ is itself a ring,
-it is possible to form a [[module]] $V$ over $A$.
-The action of $\mathbb{K}$ on $A$ and $A$ on $V$ induces an action of $\mathcal{K}$ on $V$,
-thus the module $V$ inherits the $\mathcal{K}$-linear structure of the underlying ring $A$.
+Since a [[R-monoid]] $\mathcal{A}$ is itself a ring,
+it is possible to form a [[module]] $V$ over $\mathcal{A}$.
+The action of $\mathbb{K}$ on $\mathcal{A}$ and $\mathcal{A}$ on $V$ induces an action of $\mathcal{K}$ on $V$,
+thus the module $V$ inherits the $\mathcal{K}$-linear structure of the underlying ring $\mathcal{A}$.
 Therefore $V$ is a $\mathcal{K}$-[[module]]. 
 
 > [!check]- Proof

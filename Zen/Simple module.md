@@ -16,6 +16,7 @@ aliases: irreducible module
 ## See also
 
 - [[Semisimple module]]
+- [[Absolutely simple module]] over a $\mathbb{K}$-monoid
 
 #
 ---

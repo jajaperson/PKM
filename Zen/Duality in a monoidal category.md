@@ -17,7 +17,7 @@ Let $X$ and $Y$ be objects in a [[monoidal category]] $\cat C$.
 A <dfn>duality</dfn> $Y \dashv X$ consists of morphisms
 $$
 \begin{align*}
-\mathrm{ev} &: X \otimes X \to \mathbb{1} \\
+\mathrm{ev} &: Y \otimes X \to \mathbb{1} \\
 \mathrm{coëv} &: \mathbb{1} \to X \otimes Y
 \end{align*}
 $$

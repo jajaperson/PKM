@@ -21,9 +21,9 @@ In the former 0-cells are points, in the latter they are faces, &c.
 ## Bibliography
 
 - 2011\. [[Sources/@baezPhysicsTopologyLogic2011|Physics, topology, logic and computation: A Rosetta stone]]
--   1991\. [[Sources/@joyalGeometryTensorCalculus1991|The geometry of tensor calculus, I]]
--  1996\. [[Sources/@streetCategoricalStructures1996|Categorical structures]]
+- 1991\. [[Sources/@joyalGeometryTensorCalculus1991|The geometry of tensor calculus, I]]
+- 1996\. [[Sources/@streetCategoricalStructures1996|Categorical structures]]
 
 #
 ---
-#state/stub | #lang/en | #SemBr
+#state/tidy | #lang/en | #SemBr

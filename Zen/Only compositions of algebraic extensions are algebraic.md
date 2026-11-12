@@ -3,7 +3,7 @@ tags:
   - public
 ---
 [[Algebraic element|Algebraic extension]]
-# Compositions only of algebraic extensions are algebraic
+# Only compositions of algebraic extensions are algebraic
 
 Let $F : L : K$ be a [[Intermediate field extension|tower of field extensions]].
 Then $F:K$ is algebraic iff both $L:K$ and $F:L$ are algebraic.[^2009] #m/thm/field 

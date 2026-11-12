@@ -10,7 +10,7 @@ mathLink-blocks:
 [[Calculus of substitutions]]
 # Cartesian calculus of substitutions
 
-The (cartesian) **calculus of substitutions** is one way of presenting a (dependent, cartesian) [[type theory]] as a [[formal system]] which is naturally viewed as having semantics in a [[cartesian category]].
+The (cartesian) **calculus of substitutions** is one way of presenting a (dependent, cartesian) [[type theory]] as a [[formal system]] which is naturally viewed as having semantics in a [[cartesian category]] (with extra structure).
 It can be viewed as an extension of the [[linear calculus of substitutions]],
 but here we give a full presentation following _[[@angiuliPrinciplesDependentType2025|Principles of dependent type theory]]_.
 

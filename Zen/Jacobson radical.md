@@ -15,6 +15,10 @@ $$
 
 and is thus a two-sided ideal.
 
+## Examples
+
+- [[Jacobson radical of a group ring]]
+
 #
 ---
 #state/develop | #lang/en | #SemBr

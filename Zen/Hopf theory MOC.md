@@ -16,9 +16,11 @@ both for giving proofs and building intuition.
 ## Algebras
 
 - [[R-comonoid]]
+    - [[Pointed K-comonoid]]
 - [[R-bimonoid]]
-    - [[Quasitriangular K-bimonoid]]
+    - [[Almost-cocommutative R-bimonoid]], [[Quasitriangular R-bimonoid]]
 - [[Hopf algebra]]
+    - [[Pointed Hopf algebra]]
 
 ### Examples
 
@@ -38,13 +40,17 @@ both for giving proofs and building intuition.
 
 #### Subsets
 
+- [[R-submonoid]]
+- [[R-subcomonoid]]
+    - [[Fundamental theorem of K-comonoids]]
+- [[R-subbimonoid]]
 - [[Coïdeal]]
 - [[Biïdeal]]
 
 #### Elements
 
-- [[Quasitriangular K-bimonoid|$\mathrm{R}$-matrix]]
-- [[Tracelike]]
+- [[Quasitriangular R-bimonoid|$\mathrm{R}$-matrix]]
+- [[Drinfel'd element]]
 - [[Casimir invariant of a Hopf K-algebra]]
 
 ### Externally
@@ -55,12 +61,16 @@ both for giving proofs and building intuition.
 - [[Restricted dual of an R-monoid]]
 - [[Restricted dual R-bimonoid]]
 
+
 ## Representations
+
+[[A-module]]
 
 ### Internally
 
 - [[H-invariant]]
 - [[Annihilating coïdeal]]
+- [[Annihilating antipous-invariant subset]]
 - [[Bimonoid and Hopf annihilators]]
 
 ### Externally
@@ -69,6 +79,15 @@ both for giving proofs and building intuition.
 - [[H-hom module]]
 - [[Dual H-module]]
 - [[Adjoint action]]
+
+## Corepresentations
+
+- [[C-comodule]]
+- [[Simple C-comodule]]
+
+### Internally
+
+- [[C-subcomodule]]
 
 
 #

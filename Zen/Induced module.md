@@ -4,7 +4,7 @@ tags:
 ---
 [[Module theory MOC]]
 # Induced module
-Let $A$ be a [[K-monoid|$\mathbb K$-monoid]], $B \leq A$ be a [[Unital subalgebra|$\mathbb K$-submonoid]], and $V$ be a $B$-[[Module over an R-monoid|module]].
+Let $A$ be a [[K-monoid|$\mathbb K$-monoid]], $B \leq A$ be a [[R-submonoid|$\mathbb K$-submonoid]], and $V$ be a $B$-[[A-module|module]].
 The $A$-module **induced** by the $B$-module $V$ is a canonical way of extending $V$ to accomodate a representation of $A$,
 as formalized by the [[#Universal property]].[^1988]
 We have the adjunction
@@ -16,7 +16,7 @@ More generally we can consider [[Change of ring]] along a ring homomorphism.
 
 ## Universal property
 
-Let $A$ be [[K-monoid|$\mathbb K$-ring]], $B \leq A$ be a [[Unital subalgebra|$\mathbb K$-subring]], and $V$ be a $B$-[[Module over an R-monoid|module]]. The $A$-module **induced** by the $B$-module $V$ is a pair consisting of an $A$-module $\Ind_{B}^A V = A \otimes_{B} V$ and a $B$-[[Module homomorphism]] $\iota : V \to \Ind^A_{B} V$
+Let $A$ be [[K-monoid|$\mathbb K$-ring]], $B \leq A$ be a [[R-submonoid|$\mathbb K$-subring]], and $V$ be a $B$-[[A-module|module]]. The $A$-module **induced** by the $B$-module $V$ is a pair consisting of an $A$-module $\Ind_{B}^A V = A \otimes_{B} V$ and a $B$-[[Module homomorphism]] $\iota : V \to \Ind^A_{B} V$
 such that given any $A$-module $W$ a $B$-module homomorphism $f : V \to W$
 factorizes uniquely through $\iota$ #m/def/ralg 
 
@@ -67,8 +67,8 @@ $$
 
 ## Graded structure
 
-Let $A$ be a $\mathfrak{A}$-[[Graded algebra|graded]] [[K-monoid]], $B \leq A$ be [[Unital subalgebra|unital]] [[graded subalgebra]],
-and $V$ be a [[Graded module|graded]] $B$-[[Module over an R-monoid|module]].
+Let $A$ be a $\mathfrak{A}$-[[Graded algebra|graded]] [[K-monoid]], $B \leq A$ be [[R-submonoid|unital]] [[graded subalgebra]],
+and $V$ be a [[Graded module|graded]] $B$-[[A-module|module]].
 Then $\Ind^A_{B} V$ has a natural graded structure, where for any $a \in A_{\alpha}$ and $v \in V_{\beta}$, $\deg(a \otimes_{B} v) = \alpha + \beta$.
 
 ## See also

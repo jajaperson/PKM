@@ -72,13 +72,11 @@ $L$ is an algebraically closed field, and [[Algebraic interior of a field extens
 
 ### Uniqueness
 
-See [[Embedding an algebraic extension into an algebraically closed field]].
-
 Suppose $\overline{K}_{1}$ and $\overline{K}_{2}$ are algebraic closures of $K$.
 Then there exists an [[Morphism of field extensions|isomorphism of field extensions]] $\psi \in \cat{Fld}_{K}(\overline{K}_{1}, \overline{K}_{2})$.
 
 > [!check]- Proof
-> By the above, there exists a homomorphism $i \in \cat{Fld}_{K} (\overline{K}_{2}, \overline{K}_{1})$,
+> Invoking Zorn, we have an [[Embedding an algebraic extension into an algebraically closed field]] $i \in \cat{Fld}_{K} (\overline{K}_{2}, \overline{K}_{1})$,
 > which is automatically injective ([[Field homomorphisms are injective]]).
 > It is also surjective, by [[Algebraically closed field#^A3]]. <span class="QED"/>
 

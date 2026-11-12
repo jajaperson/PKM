@@ -32,6 +32,7 @@ Every principal ideal domain is [[Noetherian ring|Noetherian]] (by [[Noetherian 
 
 ## Properties
 
+- [[PID implies UFD]]
 - [[Maximal ideal iff prime ideal in a PID]]
 
 #

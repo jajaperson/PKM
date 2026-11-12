@@ -38,7 +38,7 @@ Let $L:K$ be a field extension.
 > K : \overline{K} : \overline{K}(\alpha)
 > \end{align*}
 > $$
-> and since [[Compositions only of algebraic extensions are algebraic]], $K:K(\alpha)$ is an algebraic extension,
+> and since [[Only compositions of algebraic extensions are algebraic]], $K:K(\alpha)$ is an algebraic extension,
 > and in particular $\alpha$ is algebraic over $K$.
 > But then $\alpha \in \overline{K}$ by definition of the latter. <span class="QED"/>
 

@@ -7,7 +7,7 @@ tags:
 [[Hopf theory MOC]]
 # $\mathcal{H}$-hom module
 
-Let $\mathcal{H}$ be a [[Hopf algebra|Hopf $\mathcal{K}$-algebra]] and $\Red,\Blue$ be $\mathcal{H}$-[[Module over an R-monoid|modules]].
+Let $\mathcal{H}$ be a [[Hopf algebra|Hopf $\mathcal{K}$-algebra]] and $\Red,\Blue$ be $\mathcal{H}$-[[A-module|modules]].
 Then the $\mathcal{K}$-module
 $$
 \begin{align*}

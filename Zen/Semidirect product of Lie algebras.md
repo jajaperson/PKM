@@ -17,7 +17,7 @@ and extensions which can be written this way are precisely [[Lie algebra extensi
   [^1988]: 1988\. [[Sources/@frenkelVertexOperatorAlgebras1988|Vertex operator algebras and the Monster]], p. 7
 
 ## Internal semidirect product.
-Let $\mathfrak{a} \trianglelefteq \mathfrak{g}$ and $\mathfrak{b} \leq \mathfrak{g}$ be [[Subalgebra over a field|subalgebras]],
+Let $\mathfrak{a} \trianglelefteq \mathfrak{g}$ and $\mathfrak{b} \leq \mathfrak{g}$ be [[R-subalgebra|subalgebras]],
 the first of which is an [[Lie algebra ideal|ideal]],
 such that $\mathfrak{g} = \mathfrak{a} \oplus \mathfrak{b}$ [[Direct sum of vector spaces#Internal direct sum|internally]].
 Then $\mathfrak{g}$ is the **internal semidirect product** $\mathfrak{a} \rtimes \mathfrak{b}$.

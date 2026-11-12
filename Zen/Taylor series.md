@@ -7,8 +7,7 @@ tags:
 # Taylor series
 A Taylor [[Power series|series]] can be viewed in two ways:
 - As a way of _approximating_ any [[Differentiability|analytic]] function as a polynomial
-- A one-to-one _correspondence_ between every [[Differentiability|analytic]] function and an order $\omega$ polynomial
-  (which may be conceived as a vector space).
+- A one-to-one _correspondence_ between [[Differentiability|analytic]] functions and order $\omega$ polynomials.
 
 An order-$n$ Taylor polynomial is constructed 
 so that its value 

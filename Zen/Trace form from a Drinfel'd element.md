@@ -3,10 +3,10 @@ date: 2026-09-01
 tags:
   - public
 ---
-[[Tracelike]]
+[[Drinfel'd element]]
 # Trace form on a Hopf algebra of trace type
 
-$\mathcal{H}$ be a [[Hopf algebra|Hopf $\mathbb{K}$-algebra]], $u \in \mathcal{H}$ be a [[tracelike]], and $V$ be a finite-dimensional $\mathcal{H}$-[[Module over an R-monoid|module]] affording the representation $\pi : \mathcal{H} \to \End_{\mathbb{K}}V$.
+$\mathcal{H}$ be a [[Hopf algebra|Hopf $\mathbb{K}$-algebra]], $u \in \mathcal{H}$ be a [[Drinfel'd element]], and $V$ be a finite-dimensional $\mathcal{H}$-[[A-module|module]] affording the representation $\pi : \mathcal{H} \to \End_{\mathbb{K}}V$.
 Then the <dfn>$u$-trace form</dfn> on $\mathcal{H}$
 $$
 \begin{align*}
