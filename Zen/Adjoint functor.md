@@ -60,6 +60,12 @@ See [[Free-forgetful adjunction]].
 
 ## Unit and coünit
 
+> [!warning] Todo
+> The [1Lab](https://1lab.dev/Cat.Functor.Adjoint.html) refers to what I describe here as free/cofree objects,
+> which has the advantage of making sense locally as well as globally.
+> This should be refactored along these lines,
+> and “unit and coünit” should be reserved for the zigzag identities.
+
 We can equivalently rephrase the condition for an adjunction in terms of a **unit** or **coünit**, so named since they form the corresponding data for a [[monad]] or [[comonad]] induced by the adjunction respectively.
 
 - There exists a [[natural transformation]] $\eta: 1\Rightarrow UF : \cat C \to \cat C$ called the **unit** of adjunction

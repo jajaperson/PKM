@@ -45,7 +45,7 @@ $$
 $$
 
 Let $P(\ell,r)$ denote the [[Projective indecomposable modules of the Drinfel'd double of the Taft algebra|projective indecomposable cover]] of $V(\ell,r)$.
-When $\ell + \ell' \geq n$, the tensor product $V(\ell,r) \otimes V(\ell',r')$ has [[Krull-Remak-Schmidt theorem|Remak decomposition]] decomposition[^2017]
+When $\ell +j \ell' \geq n$, the tensor product $V(\ell,r) \otimes V(\ell',r')$ has [[Krull-Remak-Schmidt theorem|Remak decomposition]] decomposition[^2017]
 $$
 \begin{align*}
 \bigoplus_{i=\left\lfloor  \frac{\ell+\ell'-n}{2}  \right\rfloor}^{\ell+\ell'-n-1} P(\ell+\ell'-1-2i, r + r' + i)

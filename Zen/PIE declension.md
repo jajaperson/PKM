@@ -24,4 +24,4 @@ Case and number were reflected by long morphologized _fused_ endings, with no di
 
 #
 ---
-#state/develop | #lang/en | #SemBr | #flashcards/linguistics/PIE/morphology
+#state/stub | #lang/en | #SemBr | #flashcards/linguistics/PIE/morphology

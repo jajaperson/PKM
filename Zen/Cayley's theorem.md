@@ -9,7 +9,11 @@ tags:
 
 **Cayley's theorem** states that any group $G$ of order $n$ is isomorphic to a subset of the (its) [[symmetric group]] $G! \cong S_{n}$. #m/thm/group 
 
-Given an arbitrary group $(G, \cdot)$ we can define an injective [[Group monomorphism|monomorphism]] into the [[symmetric group]] of its underlying set $G$.
+> Now although Cayley's representation theorem may have delayed the development of abstract group theory,
+> it did at least stabilize the axioms of the subject by demonstrating that they were indeed sufficient to capture “the algebra of \[permutations\].”
+> <br/><small>— Peter Johnstone — 1982. [[@johnstone1982StoneSpaces|Stone spaces]], p. xiii</small>
+
+Given an arbitrary group $(G, \cdot)$ we can define a [[Group monomorphism|monomorphism]] into the [[symmetric group]] of its underlying set $G$.
 For any $h \in G$, we define the bijection
 $$
 \begin{align*}

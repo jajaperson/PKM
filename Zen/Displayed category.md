@@ -25,10 +25,10 @@ $$
 $$
 consists of[^2017] #m/def/cat/dis
 
-- for each object $c \in \cat C_{0}$, a [[collection]] $\cat D_{c}$ of objects over $c$;
-- for each morphism $f \in \cat C(a,b)$, $x \in \cat D_{a}$ and $y \in \cat D_{b}$, a [[set]] of morphisms from $x$ to $y$ over $f$, denoted $\cat D_{f}(x,y)$ or $x \to_{f} y$;
-- for each object $c \in \cat C_{0}$ and $x \in \cat D_{c}$, a morphism $1_{x} \in \cat D_{\id_{c}}(x,x)$;
-- for all morphisms $f \in \cat C(a,b)$ and $g \in \cat C(b,c)$ and objects $x \in \cat D_{a}$, $y \in \cat D_{b}$, and $z \in \cat D_{c}$, a composition function
+- for each object $c : \cat C_{0}$, a [[collection]] $\cat D_{c}$ of objects over $c$;
+- for each morphism $f : \cat C(a,b)$, $x : \cat D_{a}$ and $y : \cat D_{b}$, a [[set]] of morphisms from $x$ to $y$ over $f$, denoted $\cat D_{f}(x,y)$ or $x \to_{f} y$;
+- for each object $c : \cat C_{0}$ and $x : \cat D_{c}$, a morphism $1_{x} : \cat D_{\id_{c}}(x,x)$;
+- for all morphisms $f : \cat C(a,b)$ and $g : \cat C(b,c)$ and objects $x : \cat D_{a}$, $y : \cat D_{b}$, and $z : \cat D_{c}$, a composition function
   $$
   \begin{align*}
   (\circ) : \cat D_{g}(y,z) \times \cat D_{f}(x,y) \to \cat D_{gf} (x,z)
@@ -37,11 +37,11 @@ consists of[^2017] #m/def/cat/dis
 
 where these data satisfy
 
-- $1_{y} \circ \bar{f} = \bar{f}$ and  $\bar{f} \circ 1_{x} = \bar{f}$ for any $\bar{f} \in \cat D_{f}(x,y)$;
+- $1_{y} \circ \bar{f} = \bar{f}$ and  $\bar{f} \circ 1_{x} = \bar{f}$ for any $\bar{f} : \cat D_{f}(x,y)$;
 - $\bar{h} \circ (\bar{g} \circ \bar{f}) = (\bar{h} \circ \bar{g}) \circ \bar{f}$ for appropriately typed $\bar{f},\bar{g},\bar{h}$.
 
 In the quintessential examples, we think of an object $x$ over $a$ as a structure on $a$,
-and a morphism $\bar{f} \in \cat D_{f}(x,y)$ as a _witness_ that $\bar{f}$ is structure-preserving.
+and a morphism $\bar{f} : \cat D_{f}(x,y)$ as a _witness_ that $\bar{f}$ is structure-preserving.
 Thus displayed categories are naturally used in a paradigm with [[propositions as types]].
 
 ## Further terminology

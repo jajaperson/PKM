@@ -29,8 +29,6 @@ Some features listed here may have derivational origins, but definitely by Core 
 graph LR;
   nominals[nominals - declension]
   verbs[finite verbs - conjugation]
-  nominals-->|gender*|nominals
-  nominals-->|number|nominals
   verbs-->|case|nominals
   nominals-->|person|verbs
   nominals-->|number|verbs
@@ -58,8 +56,8 @@ These were formed from aspect stems with the addition of a suffix.
 
 ### Expression of inflectional categories
 
-- [[PIE declension]] (inflection of nominals)
 - [[PIE conjugation]] (inflection of verbs)
+- [[PIE declension]] (inflection of nominals) (stub)
 
 
 #

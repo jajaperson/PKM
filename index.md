@@ -17,12 +17,16 @@ Since then, I have become interested in type theory and Univalent Foundations.
 - On Github: [jajaperson](https://github.com/jajaperson)
 - On Codeberg: [jajaperson](https://codeberg.org/jajaperson)
 
+## Talks
+
+- **McKay quivers of Hopf algebras** • December 2026<br/>
+  Contributed talk, AustMS, Perth, Australia — [[AustMS-2026.pdf|slides]]
 
 ## About this site
 
 This site contains the “public” section of my notes I have been writing since I started university in 2022. 
 As such, there is a bit of a range in sophistication — and potentially accuracy.
-The notes cover anything that has taken my interest over the years from [[Proto-Indo-European MOC|Proto-Indo-European]] to [[Differential geometry MOC|differential geometry]].
+The notes cover anything that has taken my interest over the years from [[PIE morphology MOC|Proto-Indo-European morphology]] to [[Differential geometry MOC|differential geometry]].
 
 Keep in mind that greyed out links can either be notes I haven't decided to make public,
 or otherwise haven't gotten around to writing yet.

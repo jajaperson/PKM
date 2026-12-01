@@ -202,7 +202,7 @@ In the [[Middle High German]] period,
 - _werden_ / _wird_ / _wurde_ or _ward_ / _wurden_ / _würde_ / _geworden_ or _worden_
 (to become)
 →
-**Class 3b
+**Class 3b**
 
 - _helfen_ / _hilft_ / _half_ / _halfen_ / _hülfe_ / _geholfen_
 (to help)

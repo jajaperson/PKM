@@ -170,7 +170,7 @@ The optative of the 3pl. had a few peculiarities worth noting
 - In the active voice, it appears to always have taken the full-grade ending <em class="recon">-ént</em>, even when the stem bore accent.
 - In the passive voice, it appears to have retained the archaic <em class="recon">-ró</em> ending
 
-These are my own observations based on the conjugations to be observed in Ringe.
+These are my own observations based on the conjugations presented in Ringe.
 
 #
 ---

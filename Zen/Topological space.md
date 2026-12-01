@@ -7,7 +7,9 @@ aliases: open, closed
 # Topological space
 Abstractly, a **topological space** $(X, \mathcal T)$ consists of a set $X$ 
 and a collection of subsets $\mathcal T \sube \mathcal{P}(X)$
-such that[^br] #m/def/topology 
+such that $\mathcal{T}$ is a [[Frame|subframe]] of $\mathcal{P}(X)$.
+Concretely,[^br] #m/def/topology 
+
 1. $\mathcal T$ contains at least $\0$ and $X$.
 2. Any finite or infinite union of subsets in $\mathcal T$ is also in $\mathcal T$.
 3. Any finite intersection of subsets in $\mathcal T$ is also in $\mathcal T$.
