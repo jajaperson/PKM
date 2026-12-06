@@ -3,13 +3,13 @@ tags:
   - public
 title: James Jensen
 ---
-# This site is a work in progress.
 
-My name is James Jensen. 
-In 2025 I graduated from the University of Western Australia with a Bachelor of Philosophy in Physics and Mathematics & Statistics, 
-with first class honours in pure mathematics. 
-The topic of my [[Jensen_2026_Finite-dimensional Hopf algebras.pdf|honours thesis]] was on the representation theory of Hopf algebras.
-Since then, I have become interested in type theory and Univalent Foundations.
+Hi! I'm **James Jensen**. In some places I go by my initials **jaj**.
+
+I graduated from the University of Western Australia in 2025 with a BPhil[^1] in Maths and Physics.
+My [[Jensen_2026_Finite-dimensional Hopf algebras.pdf|honours thesis]] was on the representation theory of finite-dimensional Hopf algebras.
+
+These days I spend most of my time thinking about types and categories (you should check out the [1Lab](https://1lab.dev)!) but still occassionally dip my toes in representation theory. 
 
 ## Find me
 
@@ -20,13 +20,14 @@ Since then, I have become interested in type theory and Univalent Foundations.
 ## Talks
 
 - **McKay quivers of Hopf algebras** • December 2026<br/>
-  Contributed talk, AustMS, Perth, Australia — [[AustMS-2026.pdf|slides]]
+  Contributed talk, AustMS 2026, Perth, Australia — [[AustMS-2026.pdf|slides]]
 
 ## About this site
 
 This site contains the “public” section of my notes I have been writing since I started university in 2022. 
 As such, there is a bit of a range in sophistication — and potentially accuracy.
 The notes cover anything that has taken my interest over the years from [[PIE morphology MOC|Proto-Indo-European morphology]] to [[Differential geometry MOC|differential geometry]].
+Hopefully I will eventually add a search function.
 
 Keep in mind that greyed out links can either be notes I haven't decided to make public,
 or otherwise haven't gotten around to writing yet.
@@ -36,7 +37,7 @@ Also, I still have a bit of work to do before these notes look completely correc
 - [[Physics MOC]]
 - [[Language MOC]]
 
-## Known issues
+### Known issues
 
 Current problems with this website include
 
@@ -44,3 +45,5 @@ Current problems with this website include
 - Links in mermaid diagrams do not work.
 
 If you notice anything else off, please let me know.
+
+[^1]: The [Bachelor of Philosophy](https://www.uwa.edu.au/study/courses/bachelor-of-philosophy) is a slightly idiosyncratic degree offered by UWA intended for those who aim to pursue research or academia. 
