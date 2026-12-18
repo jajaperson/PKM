@@ -6,6 +6,9 @@ tags:
 # The development of ‘to be’ in Indo-European languages
 
 
+The verb ‘to be’ takes many different forms in Indo-European languages with many distinct PIE roots.
+The chart below traces the etymology of the verb in [[English]], [[Greek]], [[Russian]], and [[French]] to six distinct PIE verbs.
+
 ```mermaid
 graph TD;
 En_be["En: <em class='ling'>be/is/am/are/was/were/being/been</em>"]
@@ -76,6 +79,7 @@ PBS_butei==>PSl_bỳti
 PIE_Hésti==>PBS_butei
 PIE_bʰuH==>PBS_butei
 ```
+
 
 
 #

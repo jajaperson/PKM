@@ -21,7 +21,7 @@ $$
 > \end{align*}
 > $$
 > where we note all fields in $Z$ are algebraic extensions of $K$.
-> We show that every [[Poset#^chain]] $C$ in $Z$ has an upper bound.
+> We show that every [[Ordered set#^chain]] $C$ in $Z$ has an upper bound.
 > Let $M_{C} = \bigcup_{(M,i_{M}) \in Z} M$ which is a field.
 > If $\alpha \in M_{C}$, then we define $i_{M_{C}}(\alpha) = i_{M}(\alpha) \in L$ for some $(M, i_{M}) \in C$,
 > which is clearly independent of the choice of $M$.

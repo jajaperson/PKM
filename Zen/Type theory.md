@@ -62,6 +62,8 @@ In a dependent type theory, a type is typically defined by four (sets of) infere
 
 For an example, see the [[Type of booleans]].
 
+
+
 ## Formalization
 
 There are several ways to formalize a type theory.

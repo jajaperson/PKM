@@ -13,7 +13,7 @@ there exists a factorization $\bar{f} : P \to A$ so that $q \bar{f} = f$. #m/def
 
 ![[lift.svg#invert|https://q.uiver.app/#q=WzAsMyxbMiwwLCJBIl0sWzIsMiwiQiJdLFswLDIsIlAiXSxbMCwxLCJxIiwwLHsic3R5bGUiOnsiaGVhZCI6eyJuYW1lIjoiZXBpIn19fV0sWzIsMSwiZiIsMl0sWzIsMCwiXFxleGlzdHMgXFxiYXIgZiIsMCx7InN0eWxlIjp7ImJvZHkiOnsibmFtZSI6ImRhc2hlZCJ9fX1dXQ==]]
 
-Equivalently, the covariant [[hom-functor]] $\cat C(P,-)$ preserves [[Epimorphism|epimorphisms]].
+Equivalently, the covariant [[hom-functor]] $\cat C(P,-)$ preserves [[Epimorphism|epimorphisms]]. 
 
 ## See also
 

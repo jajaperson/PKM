@@ -19,7 +19,8 @@ When (co)limits exist for all diagrams of a given shape in a category $\cat C$,
 we say $\cat C$ has $\cat J$-(co)limits.
 If $\cat C$ has $\cat J$-(co)limits for any [[small category|small]] (resp. [[Finite category|finite]]) $\cat J$, then $\cat C$ is [[Completeness and cocompleteness|(co)complete]] (resp. finitely (co)complete).
 
-## Definition
+
+## Nuts-and-bolts definition
 
 The **limit** of a [[Commutative diagram|diagram]] $\mathscr{D} : \cat J \to \cat C$ is a [[Cones and cocones|cone]] $\eta$ from $\catlim \mathscr{D}$ to $\mathscr{D}$
 such that given any other cone $\gamma$ from $B$ to $\mathscr{D}$,
@@ -56,6 +57,8 @@ commutes. Informally, the colimit of $\mathscr{D}$ is the shallowest cone under 
 
 - [[Completeness and cocompleteness]]
 - [[Continuity and cocontinuity]]
+
+## Generalization
 
 #
 ---

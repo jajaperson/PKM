@@ -21,7 +21,7 @@ hence relate to [[oidification]].
 The following characterizes some structure as categories with [[h-Prop|subsingleton]] hom-sets, hence relate to vertical [[categorification]]
 
 - [[Discrete category|Sets as categories]]
-- [[Posets as categories]]
+- [[P(r)osets as categories]]
 
 ## Free categories
 

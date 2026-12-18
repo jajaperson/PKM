@@ -7,7 +7,7 @@ tags:
 
 An $R$-[[module]] $P$ is said to be **projective** iff it is a [[projective object]] in [[Category of left modules]], 
 i.e. for any morphism $f : P \to B$
-and epimorphism $q : A \twoheadrightarrow B$ we have a lift.
+and epimorphism $q : A \twoheadrightarrow B$ there exists a lift
 
 ![[lift.svg#invert|https://q.uiver.app/#q=WzAsMyxbMiwwLCJBIl0sWzIsMiwiQiJdLFswLDIsIlAiXSxbMCwxLCJxIiwwLHsic3R5bGUiOnsiaGVhZCI6eyJuYW1lIjoiZXBpIn19fV0sWzIsMSwiZiIsMl0sWzIsMCwiXFxleGlzdHMgXFxiYXIgZiIsMCx7InN0eWxlIjp7ImJvZHkiOnsibmFtZSI6ImRhc2hlZCJ9fX1dXQ==]]
 
@@ -45,6 +45,11 @@ This is equivalent to any of the following[^2011]
 
 
   [^2011]: 2011\. [[Sources/@etingofIntroductionRepresentationTheory2011|Introduction to representation theory]], §8.1, pp. 205–332
+
+## See also
+
+- [[Injective module]], the dual concept
+- [[Projective resolution]]
 
 #
 ---

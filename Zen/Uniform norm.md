@@ -4,7 +4,7 @@ tags:
 ---
 [[Function space]]
 # Uniform norm
-**Uniform norm**[^aka] is a [[Normed vector space|norm]] on a [[Function space]] defined as the [[Poset#^sup|supremum]] of a function on its domain. #m/def/topology 
+**Uniform norm**[^aka] is a [[Normed vector space|norm]] on a [[Function space]] defined as the [[Ordered set#^sup|supremum]] of a function on its domain. #m/def/topology 
 For the space $C(I)$, the uniform norm of a function $f : I \to \mathbb{C}$
 $$
 \begin{align*}

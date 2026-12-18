@@ -2,16 +2,15 @@
 tags:
   - public
 ---
-[[Poset]]
+[[Ordered set]]
 # Preorder
-A **proset** is a [[poset]] without the property of antisymmetry, #m/def/order
-i.e. a set equipped with a relation $R$
-such that $R$ (viewed here as a set) is
+A **proset** is a [[Ordered set]] without the property of antisymmetry, #m/def/order
+i.e. a set equipped with a relation $(\leq)$
 
-1. **reflexive** — for all $a \in S$, $(a,a) \in R$
-2. **transitive** — if $(a,b) \in R$ and $(b,c) \in R$, then $(a, c) \in R$
+1. **reflexive** — for all $x : A$, we have $x \leq x$;
+2. **transitive** — if $x \leq y$ and $y \leq z$ then $x \leq z$.
 
-A preorder is equivalent to a [[Thin category]], see [[Posets as categories]].
+A preorder is equivalent to a [[Thin category]], see [[P(r)osets as categories]].
 
 #
 ---

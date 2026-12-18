@@ -1,19 +1,19 @@
 ---
 categoryName: category of posets
 mathLink: $\cat{Pos}$
-object: "[[poset]]"
+object: "[[Ordered set]]"
 morphism: "[[monotone mapping]]"
-tags: 
+tags:
   - category
   - public
 ---
-[[Poset]]
+[[Ordered set]]
 # Category of posets
 
 The **category of posets** $\cat{Pos}$ is a [[category]] where
-an object is a [[poset]]
+an object is a [[Ordered set]]
 and a morphism is a [[monotone mapping]]. #m/def/order
-It may be regarded as a [[Subcategory|full subcategory]] of [[Category of strict categories]], viewing [[Posets as categories]].
+It may be regarded as a [[Subcategory|full subcategory]] of [[Category of strict categories]], viewing [[P(r)osets as categories]].
 
 #
 ---

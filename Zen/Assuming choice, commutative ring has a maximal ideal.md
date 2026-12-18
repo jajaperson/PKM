@@ -17,7 +17,7 @@ invoking [[Zorn's lemma]]. #m/thm/ring
 > \mathcal{I} = \{ J \subsetneq R : I \trianglelefteq J \triangleleft R \}
 > \end{align*}
 > $$
-> as a [[Poset]] ordered by inclusion.
+> as a [[Ordered set|poset]] ordered by inclusion.
 > Let $\mathcal{C} \sube \mathcal{I}$ be a chain, and define $U_{\mathcal{C}} = \bigcup \mathcal{C}$.
 > Then for any $x \in U_{\mathcal{C}}$, there exists a $C \in \mathcal{C}$ such that $x \in C$,
 > and therefore $Rx \sube C \sube U_{\mathcal{C}}$,

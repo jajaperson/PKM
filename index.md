@@ -42,7 +42,6 @@ Also, I still have a bit of work to do before these notes look completely correc
 Current problems with this website include
 
 - Transclusions do not work.
-- Links in mermaid diagrams do not work.
 
 If you notice anything else off, please let me know.
 

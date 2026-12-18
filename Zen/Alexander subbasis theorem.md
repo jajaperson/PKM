@@ -11,8 +11,8 @@ Then $X$ is [[Compact space|compact]] iff $X$ has a [[Topological subbasis|subba
 > [!check]- Proof
 > The forward direction is trivially proven.
 > For the converse, suppose towards contradiction that $X$ is not compact but every subbasic open cover from $\mathcal{S}$ has a finite subcover.
-> Let $P$ denote the set of all open covers of $X$ lacking a finite subcover [[poset|partially ordered]] by inclusion.
-> By [[Zorn's lemma]], $P$ has a [[Poset#^maximal|maximal]] element $\mathcal{C}$, which itself is an open cover of $X$ admitting no finite subcover,
+> Let $P$ denote the set of all open covers of $X$ lacking a finite subcover [[Ordered set|partially ordered]] by inclusion.
+> By [[Zorn's lemma]], $P$ has a [[Ordered set#^maximal|maximal]] element $\mathcal{C}$, which itself is an open cover of $X$ admitting no finite subcover,
 > By maximality, if $V$ is an open set such that $V \notin \mathcal{C}$ then $\mathcal{C} \cup \{ V \}$ has a finite subcover $\{ V \} \cup \mathcal{C}_{V}$ for some finite $\mathcal{C}_{V} \sube \mathcal{C}$.
 > 
 > Now clearly $\mathcal{C}\cap \mathcal{S}$ does not cover $X$, for if it did it would have a finite subcover.

@@ -14,7 +14,7 @@ $$
 (\forall X,Y \in \Ob \cat C)  [\abs{\cat C {(X, Y)}} \leq 1]
 \end{align*}
 $$
-These constitute [[Preorders as categories|preorders-as-categories]].
+These constitute [[P(r)osets as categories|preorders-as-categories]].
 The additional condition of being a [[Skeletal category]],
 makes a [[Posetal category]].
 

@@ -9,7 +9,7 @@ aliases:
 # Covering
 
 Let $X$ and $\tilde{X}$ be topological spaces.
-A **covering**[^Überlagerung] of $X$ with $\tilde{X}$ is a surjective map $p : \tilde{X}\twoheadrightarrow X$ such that every $x \in X$ has a a neighbourhood $U$ such that $p^{-1}U = \coprod_{i \in I}V_{i}$ and $p \restriction V_{i} : V_{i} \to U$ is a homeomorphism for each $i \in I$. #m/def/topology 
+A **covering**[^Überlagerung] of $X$ with $\tilde{X}$ is a surjective map $p : \tilde{X}\twoheadrightarrow X$ such that every $x \in X$ has a neighbourhood $U$ such that $p^{-1}U = \coprod_{i \in I}V_{i}$ and $p \restriction V_{i} : V_{i} \to U$ is a homeomorphism for each $i \in I$. #m/def/topology 
 A neighbourhood with these properties is called an **evenly covered neighbourhood**, each $V_{i}$ is called a **sheet**, and the discrete set $p^{-1}(x)$ is called the **fibre** of $x$.[^det]
 
 [^Überlagerung]: German _Überlagerung_
@@ -20,7 +20,7 @@ A neighbourhood with these properties is called an **evenly covered neighbourhoo
 - A covering $(\tilde{X}, p)$ is called a **(path-)connected covering** iff $\tilde{X}$ (and therefore $X$) is (path-)connected.
 - For a connected covering, the **sheet number** $|I|$ is the same everywhere.
   See [[Sheet number of a connected covering]]
-- The coverings of a space $X$ form a [[Category of coverings]] $\Cov_{X}$
+- The coverings of a space $X$ form a category [[Category of coverings]]
 - The [[Characteristic subgroup of a covering]] is its image on the fundamental group
 - A [[Regular covering]] has a basepoint-invariant characteristic subgroup
 - A [[Deck transformation]] $\gamma$ is an automorphism of the covering space such that $p\gamma = p$.

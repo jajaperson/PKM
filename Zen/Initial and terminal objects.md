@@ -42,7 +42,7 @@ $$
 $$
 
 ## Examples
-### In a [[Poset]]
+### In a [[Ordered set]]
 The simplest example is perhaps in posets, viewed as categories, in which the initial and terminal objects represent the smallest and largest values respectively.
 
 ### In [[Category of sets]] and [[Category of topological spaces]]

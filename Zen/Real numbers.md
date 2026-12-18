@@ -8,9 +8,9 @@ tags:
 
 Classically, the **real numbers** are a _completion_ of [[Rational numbers]] using the axiom
 
-> Every non-empty [[Bounded set|bounded above]] subset of $\mathbb{R}$ has a [[Poset#^sup|supremum]]
+> Every non-empty [[Bounded set|bounded above]] subset of $\mathbb{R}$ has a [[Ordered set#^sup|supremum]]
 
-which also implies that every non-empty bounded below subset of $\mathbb{R}$ has an [[Poset#^inf|infimum]].
+which also implies that every non-empty bounded below subset of $\mathbb{R}$ has an [[Ordered set#^inf|infimum]].
 
 ## See also
 

@@ -8,7 +8,7 @@ tags:
 [[Measure theory MOC]]
 # Essential supremum and infimum
 
-The **essential supremum** and **infinimum** of a [[measurable function]] $f : X \to Y$[^Y] are the [[Poset|supremum and infimum]] of a function [[almost everywhere]], #m/def/measure i.e.
+The **essential supremum** and **infinimum** of a [[measurable function]] $f : X \to Y$[^Y] are the [[Ordered set|supremum and infimum]] of a function [[almost everywhere]], #m/def/measure i.e.
 $$
 \begin{align*}
 \mathrm{ess}\sup f &= \inf \{ C \in Y : \mu(\{ s \in X : f(s) > C \}) = 0 \} \\

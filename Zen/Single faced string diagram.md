@@ -51,7 +51,7 @@ is written as
 
 
 Associators are implicit, and we make unitors implicit by representing the tensor unit $\mathbb{1}$ by the empty string diagram.
-Thus generalized elements are written as
+Thus “elements” are written as
 
 ![[element-string.svg|c]]
 

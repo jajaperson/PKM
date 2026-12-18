@@ -5,7 +5,7 @@ tags:
 [[Function space]]
 # Supremum metric
 The supremum metric is the metric induced by the [[Uniform norm]] of a [[Function space]] of bound functions.
-It is the [[Poset#^sup|supremum]] of distances between corresponding values of the two functions.
+It is the [[Ordered set#^sup|supremum]] of distances between corresponding values of the two functions.
 For bounded functions on the domain $D$
 $$
 \begin{align*}

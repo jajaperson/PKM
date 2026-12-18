@@ -42,7 +42,7 @@ See also [[Relation class]].
 ## Classification
 
 - [[Equivalence relation]], [[Apartness relation]]
-- [[Proset]], [[Poset]], [[Lattice order]]
+- [[Proset]], [[Ordered set]], [[Lattice order]]
 
 #
 ---

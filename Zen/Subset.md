@@ -31,7 +31,7 @@ $p\iota = \mathrm{tt}!$. If $C$ is a set and $f : C \to B$ is a function such th
 > <span class="QED"/>
 
 This may be rephrased as a [[Fibre product and coproduct|fibre product]] for a more general [[Subobject]] via a [[Subobject classifier]],
-generalizing this construction to an arbitrary [[Elementary topos]]
+generalizing this construction to an arbitrary [[Elementary logos]]
 as well as some other categories.
 
 #

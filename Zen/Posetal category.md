@@ -11,7 +11,7 @@ We call $\cat C$ a <dfn>posetal</dfn> in either of the following equivalent case
 - $\cat C$ is a [[Gaunt category]]
 - $\cat C$ is a [[skeletal category]]
 
-These are precisely those categories arising as [[Posets as categories|posets-as-categories]].
+These are precisely those categories arising as [[P(r)osets as categories|posets-as-categories]].
 
 ---
 #state/tidy | #SemBr | #lang/en
